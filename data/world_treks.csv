@@ -1,0 +1,480 @@
+Place_ID,Country,State/Province,Region,Mountain/Peak Name,Peak Height (m),Latitude,Longitude,Trek Name,Difficulty,Duration (days),Distance (km),Base Camp,Best Season,Climbing Permit Required,Technical Grade,First Ascent Year,Summit Success Rate,Number of Expeditions,Activity_Type,Data_Confidence,Is_14_Eight_Thousander,Is_Seven_Summit,Summit_Allowed,Source
+1,India,Uttarakhand,Garhwal (Uttarkashi),Kedarkantha,3810,31.03,78.17,Kedarkantha Trek,Easy,6,20,Sankri,Dec-Apr,No,,,96,700,Trek,Medium,No,No,,uploaded_v2-1
+2,India,Uttarakhand,Garhwal (Uttarkashi),Har Ki Dun,3566,31.05,78.4,Har Ki Dun Trek,Easy-Moderate,7,47,Sankri,Apr-Jun;Sep-Nov,No,,,95,500,Trek,Medium,No,No,,uploaded_v2-1
+3,India,Uttarakhand,Garhwal (Chamoli),Roopkund,5029,30.26,79.73,Roopkund Trek,Moderate,8,53,Lohajung,May-Jun;Sep-Oct,Yes,,,85,400,Trek,Medium,No,No,,uploaded_v2-1
+4,India,Uttarakhand,Garhwal (Chamoli),Valley of Flowers,3658,30.73,79.6,Valley of Flowers Trek,Easy,6,38,Govindghat,Jul-Sep,Yes,,,97,900,Trek,Medium,No,No,,uploaded_v2-1
+5,India,Uttarakhand,Garhwal (Chamoli),Hemkund Sahib,4329,30.7,79.61,Hemkund Sahib Trek,Moderate,4,38,Govindghat,Jun-Sep,No,,,95,900,Trek,Medium,No,No,,uploaded_v2-1
+6,India,Uttarakhand,Garhwal (Chamoli),Brahmatal,3734,30.05,79.65,Brahmatal Trek,Easy-Moderate,6,24,Lohajung,Dec-Mar,No,,,95,400,Trek,Medium,No,No,,uploaded_v2-1
+7,India,Uttarakhand,Garhwal (Chamoli),Kuari Pass,4264,30.47,79.68,Kuari Pass Trek,Easy-Moderate,6,33,Joshimath,Mar-Jun;Sep-Dec,No,,,92,300,Trek,Medium,No,No,,uploaded_v2-1
+8,India,Uttarakhand,Garhwal (Uttarkashi),Darwa Top,4150,30.8,78.55,Dodital Darwa Top Trek,Moderate,6,35,Sangamchatti,Apr-Jun;Sep-Nov,No,,,90,250,Trek,Medium,No,No,,uploaded_v2-1
+9,India,Uttarakhand,Kumaon (Bageshwar),Pindari Glacier,3627,30.27,80.0,Pindari Glacier Trek,Moderate,8,90,Loharkhet,Apr-Jun;Sep-Nov,No,,,88,200,Trek,Medium,No,No,,uploaded_v2-1
+10,India,Uttarakhand,Kumaon (Bageshwar),Kafni Glacier,3860,30.28,80.02,Kafni Glacier Trek,Moderate,6,40,Loharkhet,Apr-Jun;Sep-Oct,No,,,88,80,Trek,Medium,No,No,,uploaded_v2-1
+11,India,Uttarakhand,Kumaon (Pithoragarh),Milam Glacier,3450,30.43,80.02,Milam Glacier Trek,Moderate-Difficult,10,116,Munsiyari,May-Jun;Sep-Oct,Yes,,,82,80,Trek,Medium,No,No,,uploaded_v2-1
+12,India,Uttarakhand,Garhwal (Uttarkashi),Tapovan,4463,30.92,79.07,Gaumukh Tapovan Trek,Moderate-Difficult,7,48,Gangotri,May-Oct,Yes,,,82,450,Trek,Medium,No,No,,uploaded_v2-1
+13,India,Uttarakhand,Garhwal (Uttarkashi),Kedartal,4750,30.84,78.93,Kedartal Trek,Difficult,7,36,Gangotri,May-Oct,Yes,,,75,150,Trek,Medium,No,No,,uploaded_v2-1
+14,India,Uttarakhand,Garhwal (Tehri),Nag Tibba,3022,30.63,78.15,Nag Tibba Trek,Easy,2,16,Pantwari,Year-round,No,,,98,800,Trek,Medium,No,No,,uploaded_v2-1
+15,India,Uttarakhand,Garhwal (Rudraprayag),Chandrashila,4130,30.49,79.21,Chopta Tungnath Chandrashila Trek,Easy,3,12,Chopta,Apr-Jun;Sep-Nov,No,,,97,1000,Trek,Medium,No,No,,uploaded_v2-1
+16,India,Uttarakhand,Garhwal (Uttarkashi),Kalindi Khal,5947,30.82,79.45,Kalindi Khal Trek,Extreme,14,120,Gangotri,Aug-Sep,Yes,,,55,20,Trek,Medium,No,No,,uploaded_v2-1
+17,India,Uttarakhand,Garhwal (Uttarkashi),Bali Pass,4950,31.02,78.5,Bali Pass Trek,Difficult,8,60,Sankri,May-Jun;Sep-Oct,Yes,,,70,100,Trek,Medium,No,No,,uploaded_v2-1
+18,India,Uttarakhand,Garhwal (Chamoli),Bedni Bugyal,3354,30.22,79.7,Ali Bedni Bugyal Trek,Easy-Moderate,6,33,Lohajung,Apr-Jun;Sep-Nov,No,,,93,250,Trek,Medium,No,No,,uploaded_v2-1
+19,India,Uttarakhand,Garhwal (Rudraprayag),Deoria Tal,2438,30.51,79.1,Deoria Tal Chandrashila Trek,Easy,5,24,Sari,Mar-Jun;Sep-Dec,No,,,97,500,Trek,Medium,No,No,,uploaded_v2-1
+20,India,Uttarakhand,Garhwal (Uttarkashi),Ruinsara Tal,3500,31.07,78.45,Ruinsara Tal Trek,Moderate,8,55,Sankri,Apr-Jun;Sep-Nov,No,,,88,150,Trek,Medium,No,No,,uploaded_v2-1
+21,India,Uttarakhand,Garhwal (Chamoli),Gorson Bugyal,3056,30.49,79.6,Gorson Bugyal Trek,Easy,2,8,Auli,Apr-Jun;Sep-Nov,No,,,98,300,Trek,Medium,No,No,,uploaded_v2-1
+22,India,Uttarakhand,Kumaon (Bageshwar),Sunderdhunga Glacier,3230,30.17,79.97,Sunderdhunga Glacier Trek,Moderate,7,75,Loharkhet,Apr-Jun;Sep-Nov,No,,,85,100,Trek,Medium,No,No,,uploaded_v2-1
+23,India,Uttarakhand,Garhwal Himalaya (Nanda Devi Sanctuary),Nanda Devi,7816,30.37,79.97,Nanda Devi Expedition (closed to climbers since 1982),Extreme,35,100,Sarson Patal,May-Jun;Sep-Oct,Yes,D,1936,0,0,Expedition,High,No,No,No,uploaded_v2-1
+24,India,Uttarakhand,Kumaon Himalaya,Nanda Devi East,7434,30.37,80.0,Nanda Devi East Expedition,Extreme,30,80,Lwanl,May-Jun;Sep-Oct,Yes,D,1939,40,3,Expedition,High,No,No,Yes,uploaded_v2-1
+25,India,Uttarakhand,Garhwal (Chamoli),Kamet,7756,30.92,79.59,Kamet Expedition,Extreme,30,90,Raikana,Jun;Sep,Yes,PD,1931,45,5,Expedition,High,No,No,Yes,uploaded_v2-1
+26,India,Uttarakhand,Garhwal (Chamoli),Trisul I,7120,30.31,79.77,Trisul Expedition,Hard,20,65,Bethartoli,May-Jun;Sep-Oct,Yes,PD,1907,50,6,Expedition,High,No,No,Yes,uploaded_v2-1
+27,India,Uttarakhand,Garhwal (Chamoli),Satopanth,7075,30.75,79.32,Satopanth Expedition,Extreme,24,70,Satopanth Glacier,May-Jun;Sep-Oct,Yes,AD,1947,40,3,Expedition,High,No,No,Yes,uploaded_v2-1
+28,India,Uttarakhand,Garhwal (Rudraprayag),Kedarnath Peak,6940,30.79,79.05,Kedarnath Peak Climb,Hard,18,55,Kedar Kharak,May-Jun;Sep-Oct,Yes,AD,1947,45,4,Peak Climbing,High,No,No,Yes,uploaded_v2-1
+29,India,Uttarakhand,Garhwal (Uttarkashi),Bandarpunch,6316,31.0,78.55,Bandarpunch Climb,Hard,14,50,Bandarpunch Base,May-Jun;Sep-Oct,Yes,PD,1950,55,10,Peak Climbing,High,No,No,Yes,uploaded_v2-1
+30,India,Uttarakhand,Garhwal (Uttarkashi),Shivling,6543,30.87,79.0,Shivling Climb,Extreme,18,60,Tapovan,May-Jun;Sep-Oct,Yes,D,1974,35,4,Peak Climbing,High,No,No,Yes,uploaded_v2-1
+31,India,Uttarakhand,Garhwal (Uttarkashi),Thalay Sagar,6904,30.88,78.9,Thalay Sagar Climb,Extreme,20,65,Kedartal,Sep-Oct,Yes,TD,1979,30,2,Peak Climbing,High,No,No,Yes,uploaded_v2-1
+32,India,Uttarakhand,Garhwal (Chamoli),Changabang,6864,30.49,79.91,Changabang Climb,Extreme,25,90,Changabang Base,May-Jun;Sep-Oct,Yes,TD,1974,30,1,Expedition,High,No,No,Yes,uploaded_v2-1
+33,India,Uttarakhand,Garhwal (Chamoli),Dunagiri,7066,30.52,79.83,Dunagiri Climb,Extreme,28,80,Dunagiri Base,May-Jun;Sep-Oct,Yes,AD,1939,35,1,Expedition,High,No,No,Yes,uploaded_v2-1
+34,India,Uttarakhand,Kumaon (Pithoragarh),Panchchuli II,6904,30.2,80.42,Panchchuli II Climb,Hard,24,70,Dugtu,May-Jun;Sep-Oct,Yes,AD,1973,40,3,Expedition,High,No,No,Yes,uploaded_v2-1
+35,India,Uttarakhand,Kumaon (Pithoragarh),Nanda Kot,6861,30.28,80.07,Nanda Kot Climb,Hard,18,60,Pindari Glacier,May-Jun;Sep-Oct,Yes,AD,Unknown,35,2,Peak Climbing,Medium,No,No,Yes,uploaded_v2-1
+36,India,Uttarakhand,Garhwal (Chamoli),Abi Gamin,7355,30.93,79.6,Abi Gamin Climb,Extreme,28,80,Raikana,Jun;Sep,Yes,PD,Unknown,40,2,Expedition,Medium,No,No,Yes,uploaded_v2-1
+37,India,Uttarakhand,Garhwal (Chamoli),Mana Peak,7272,30.87,79.53,Mana Peak Climb,Extreme,28,85,Mana Village,Jun;Sep,Yes,AD,Unknown,30,1,Expedition,Medium,No,No,Yes,uploaded_v2-1
+38,India,Himachal Pradesh,Kullu,Hampta Pass,4270,32.27,77.31,Hampta Pass Trek,Moderate,5,25,Jobra,Jun-Sep,No,,,92,500,Trek,Medium,No,No,,uploaded_v2-1
+39,India,Himachal Pradesh,Kullu,Bhrigu Lake,4300,32.3,77.15,Bhrigu Lake Trek,Moderate,4,20,Gulaba,Jun-Sep,No,,,93,400,Trek,Medium,No,No,,uploaded_v2-1
+40,India,Himachal Pradesh,Kullu,Beas Kund,3700,32.33,77.1,Beas Kund Trek,Easy-Moderate,3,16,Solang,Apr-Jun;Sep-Nov,No,,,96,400,Trek,Medium,No,No,,uploaded_v2-1
+41,India,Himachal Pradesh,Lahaul-Spiti,Chandratal,4250,32.48,77.62,Chandratal Trek,Easy,4,20,Batal,Jun-Sep,No,,,97,300,Trek,Medium,No,No,,uploaded_v2-1
+42,India,Himachal Pradesh,Kullu (Parvati Valley),Pin Parvati Pass,5300,31.9,77.8,Pin Parvati Pass Trek,Difficult,10,110,Barshaini,Jul-Sep,Yes,,,65,120,Trek,Medium,No,No,,uploaded_v2-1
+43,India,Himachal Pradesh,Mandi,Parashar Lake,2730,31.75,77.09,Parashar Lake Trek,Easy,2,10,Baggi,Mar-Jun;Sep-Dec,No,,,98,500,Trek,Medium,No,No,,uploaded_v2-1
+44,India,Himachal Pradesh,Kangra,Triund,2828,32.24,76.33,Triund Trek,Easy,2,9,McLeodganj,Oct-Jun,No,,,98,1500,Trek,Medium,No,No,,uploaded_v2-1
+45,India,Himachal Pradesh,Kangra,Indrahar Pass,4342,32.26,76.36,Indrahar Pass Trek,Moderate,4,35,Dharamshala,Apr-Jun;Sep-Nov,No,,,85,120,Trek,Medium,No,No,,uploaded_v2-1
+46,India,Himachal Pradesh,Kullu,Chanderkhani Pass,3660,32.11,77.25,Chanderkhani Pass Trek,Easy-Moderate,3,16,Naggar,Apr-Jun;Sep-Nov,No,,,94,300,Trek,Medium,No,No,,uploaded_v2-1
+47,India,Himachal Pradesh,Kinnaur,Kinner Kailash,6050,31.5,78.43,Kinner Kailash Yatra Trek,Difficult,3,30,Kalpa,Jul-Sep,Yes,,,85,150,Trek,Medium,No,No,,uploaded_v2-1
+48,India,Himachal Pradesh,Kinnaur,Rupin Pass,4650,31.3,78.2,Rupin Pass Trek,Moderate-Difficult,7,52,Dhaula,May-Jun;Sep-Oct,No,,,85,400,Trek,Medium,No,No,,uploaded_v2-1
+49,India,Himachal Pradesh,Kullu (Parvati Valley),Sar Pass,4200,32.0,77.4,Sar Pass Trek,Moderate,5,48,Kasol,Apr-Jun;Sep-Nov,No,,,93,500,Trek,Medium,No,No,,uploaded_v2-1
+50,India,Himachal Pradesh,Shimla,Buran Ghati,4572,31.28,77.99,Buran Ghati Trek,Moderate-Difficult,6,38,Janglik,Jun-Sep,No,,,85,200,Trek,Medium,No,No,,uploaded_v2-1
+51,India,Himachal Pradesh,Kullu (Tirthan Valley),Serolsar Lake,3100,31.56,77.35,Serolsar Lake Trek,Easy,2,10,Jibhi,Apr-Jun;Sep-Nov,No,,,97,500,Trek,Medium,No,No,,uploaded_v2-1
+52,India,Himachal Pradesh,Kangra,Kareri Lake,2934,32.3,76.28,Kareri Lake Trek,Easy-Moderate,3,28,Ghera,Apr-Jun;Sep-Nov,No,,,94,200,Trek,Medium,No,No,,uploaded_v2-1
+53,India,Himachal Pradesh,Kullu,Deo Tibba,6001,32.32,77.34,Deo Tibba Expedition,Hard,10,25,Chikka,May-Jun;Sep-Oct,Yes,AD,Unknown,55,4,Peak Climbing,Medium,No,No,Yes,uploaded_v2-1
+54,India,Himachal Pradesh,Kullu,Indrasan,6221,32.3,77.34,Indrasan Expedition,Hard,10,25,Chikka,May-Jun;Sep-Oct,Yes,AD,Unknown,50,3,Peak Climbing,Medium,No,No,Yes,uploaded_v2-1
+55,India,Himachal Pradesh,Kullu,Friendship Peak,5289,32.35,77.15,Friendship Peak Climb,Moderate,8,25,Dhundi,Jun-Sep,Yes,PD,Unknown,65,30,Peak Climbing,Medium,No,No,Yes,uploaded_v2-1
+56,India,Himachal Pradesh,Kullu,Hanuman Tibba,5982,32.34,77.1,Hanuman Tibba Expedition,Hard,10,30,Solang,May-Jun;Sep-Oct,Yes,AD,Unknown,45,3,Peak Climbing,Medium,No,No,Yes,uploaded_v2-1
+57,India,Ladakh,Leh,Stok Kangri,6153,33.98,77.45,Stok Kangri Trek,Difficult,7,40,Stok Village,Jun-Sep,Yes,F,Unknown,60,300,Peak Climbing,Medium,No,No,Yes,uploaded_v2-1
+58,India,Ladakh,Leh,Kang Yatse II,6250,33.98,77.4,Kang Yatse II Climb,Hard,10,60,Nimaling,Jul-Sep,Yes,PD,Unknown,55,40,Peak Climbing,Medium,No,No,Yes,uploaded_v2-1
+59,India,Ladakh,Leh,Kongmaru La,5150,33.85,77.3,Markha Valley Trek,Moderate-Difficult,8,75,Spituk,Jun-Sep,No,,,85,800,Trek,Medium,No,No,,uploaded_v2-1
+60,India,Ladakh,Zanskar,Nerak,3390,33.45,76.95,Chadar Trek,Difficult,9,105,Chilling,Jan-Feb,No,,,85,60,Trek,Medium,No,No,,uploaded_v2-1
+61,India,Ladakh,Rupshu,Tso Moriri,4522,32.9,78.3,Tso Moriri Trek,Moderate,7,88,Rumtse,Jun-Sep,No,,,85,80,Trek,Medium,No,No,,uploaded_v2-1
+62,India,Ladakh,Leh (Sham Valley),Sham Valley,3600,34.25,77.3,Sham Valley Trek,Easy,5,40,Likir,Apr-Oct,No,,,97,200,Trek,Medium,No,No,,uploaded_v2-1
+63,India,Ladakh,Kargil (Suru Valley),Nun,7135,33.99,76.05,Nun Expedition,Extreme,28,85,Nun Kun Base,Jun-Jul,Yes,AD,1953,40,3,Expedition,High,No,No,Yes,uploaded_v2-1
+64,India,Ladakh,Kargil (Suru Valley),Kun,7077,33.97,76.0,Kun Expedition,Extreme,28,85,Nun Kun Base,Jun-Jul,Yes,AD,1913,35,2,Expedition,High,No,No,Yes,uploaded_v2-1
+65,India,Ladakh,Nubra,Saser Kangri I,7672,34.86,77.75,Saser Kangri Expedition,Extreme,35,110,Saser Base,Jun-Sep,Yes,D,1973,25,2,Expedition,High,No,No,Yes,uploaded_v2-1
+66,India,Jammu and Kashmir,Kashmir Valley (Ganderbal),Kolahoi,5425,34.22,75.42,Kolahoi Expedition,Hard,10,60,Aru,Jul-Sep,Yes,D,1912,40,5,Peak Climbing,High,No,No,Yes,uploaded_v2-1
+67,India,Jammu and Kashmir,Kashmir Valley (Ganderbal),Gadsar Pass,4200,34.33,75.2,Kashmir Great Lakes Trek,Moderate-Difficult,7,70,Sonamarg,Jul-Sep,No,,,85,300,Trek,Medium,No,No,,uploaded_v2-1
+68,India,Jammu and Kashmir,Kashmir Valley (Anantnag),Tarsar Lake,3795,34.05,75.32,Tarsar Marsar Trek,Moderate,6,48,Aru,Jul-Sep,No,,,88,100,Trek,Medium,No,No,,uploaded_v2-1
+69,India,Sikkim,West Sikkim,Goecha La,4940,27.7,88.15,Goecha La Trek,Difficult,10,90,Yuksom,Apr-May;Oct-Nov,Yes,,,85,200,Trek,Medium,No,No,,uploaded_v2-1
+70,India,Sikkim,West Sikkim,Dzongri,4030,27.53,88.13,Dzongri Trek,Moderate,6,50,Yuksom,Mar-May;Oct-Nov,Yes,,,92,300,Trek,Medium,No,No,,uploaded_v2-1
+71,India,West Bengal,Darjeeling (Singalila),Sandakphu,3636,27.1,88.0,Sandakphu Trek,Easy-Moderate,5,60,Manebhanjan,Mar-May;Oct-Dec,No,,,96,800,Trek,Medium,No,No,,uploaded_v2-1
+72,India,West Bengal,Darjeeling (Singalila),Phalut,3600,27.03,88.0,Singalila Phalut Trek,Moderate,7,90,Manebhanjan,Mar-May;Oct-Dec,No,,,92,200,Trek,Medium,No,No,,uploaded_v2-1
+73,India,Sikkim,North Sikkim,Kangchenjunga,8586,27.7,88.15,Kangchenjunga Expedition (Sikkim side closed to climbing),Extreme,60,250,Kangchenjunga Base,Apr-May,Yes,TD,1955,20,0,Expedition,High,Yes,No,No,uploaded_v2-1
+74,India,Nagaland,Kohima,Dzukou Valley,2452,25.55,94.07,Dzukou Valley Trek,Easy,2,18,Viswema,Jun-Sep;Oct-Mar,Yes,,,96,250,Trek,Medium,No,No,,uploaded_v2-1
+75,India,Mizoram,Lawngtlai,Phawngpui,2157,22.63,93.03,Phawngpui Trek,Easy,2,12,Thlengpui,Oct-Mar,Yes,,,96,80,Trek,Medium,No,No,,uploaded_v2-1
+76,India,Nagaland,Kiphire,Saramati,3826,25.75,95.0,Saramati Trek,Moderate,4,60,Thanamir,Oct-Mar,Yes,,,85,40,Trek,Medium,No,No,,uploaded_v2-1
+77,India,Maharashtra,Ahmednagar (Sahyadri),Harishchandragad,1424,19.39,73.78,Harishchandragad Trek,Moderate,2,10,Pachnai,Jun-Feb,No,,,97,1000,Trek,Medium,No,No,,uploaded_v2-1
+78,India,Maharashtra,Nashik (Sahyadri),Kalsubai,1646,19.6,73.71,Kalsubai Trek,Easy-Moderate,1,8,Bari,Jun-Mar,No,,,98,1500,Trek,Medium,No,No,,uploaded_v2-1
+79,India,Maharashtra,Pune (Sahyadri),Rajmachi,830,18.82,73.4,Rajmachi Trek,Easy,2,16,Lonavala,Jun-Feb,No,,,99,1200,Trek,Medium,No,No,,uploaded_v2-1
+80,India,Maharashtra,Pune (Sahyadri),Lohagad,1050,18.71,73.48,Lohagad Fort Trek,Easy,1,4,Malavli,Jun-Feb,No,,,99,1200,Trek,Medium,No,No,,uploaded_v2-1
+81,India,Maharashtra,Pune (Sahyadri),Rajgad,1394,18.25,73.68,Rajgad Trek,Moderate,2,18,Gunjavane,Jun-Feb,No,,,95,600,Trek,Medium,No,No,,uploaded_v2-1
+82,India,Maharashtra,Pune (Sahyadri),Torna,1403,18.28,73.62,Torna Trek,Moderate,2,12,Velhe,Jun-Feb,No,,,95,400,Trek,Medium,No,No,,uploaded_v2-1
+83,India,Karnataka,Chikkamagaluru (Western Ghats),Kudremukh,1894,13.13,75.25,Kudremukh Trek,Moderate,2,20,Kudremukh,Oct-Feb,Yes,,,94,400,Trek,Medium,No,No,,uploaded_v2-1
+84,India,Karnataka,Dakshina Kannada (Western Ghats),Kumara Parvatha,1712,12.66,75.69,Kumara Parvatha Trek,Moderate-Difficult,2,26,Kukke Subramanya,Oct-Feb,Yes,,,88,500,Trek,Medium,No,No,,uploaded_v2-1
+85,India,Karnataka,Chikkamagaluru (Western Ghats),Mullayanagiri,1930,13.39,75.72,Mullayanagiri Trek,Easy,1,4,Sarpadhari,Oct-Feb,No,,,99,1000,Trek,Medium,No,No,,uploaded_v2-1
+86,India,Karnataka,Kodagu (Western Ghats),Tadiandamol,1748,12.22,75.65,Tadiandamol Trek,Moderate,1,12,Kakkabe,Oct-Feb,Yes,,,94,400,Trek,Medium,No,No,,uploaded_v2-1
+87,India,Kerala,Wayanad (Western Ghats),Chembra Peak,2100,11.52,76.08,Chembra Peak Trek,Easy-Moderate,1,8,Meppadi,Oct-Feb,Yes,,,95,500,Trek,Medium,No,No,,uploaded_v2-1
+88,India,Kerala,Idukki (Western Ghats),Anamudi,2695,10.17,77.06,Anamudi Trek,Moderate,2,30,Munnar,Sep-Feb,Yes,,,90,200,Trek,Medium,No,No,,uploaded_v2-1
+89,India,Kerala,Idukki (Western Ghats),Meesapulimala,2640,10.09,77.24,Meesapulimala Trek,Moderate,3,22,Rhodo Valley,Dec-Mar,Yes,,,85,150,Trek,Medium,No,No,,uploaded_v2-1
+90,India,Kerala,Thiruvananthapuram (Western Ghats),Agasthyarkoodam,1868,8.63,77.24,Agasthyarkoodam Trek,Moderate-Difficult,3,26,Bonaccord,Jan-Mar,Yes,,,85,100,Trek,Medium,No,No,,uploaded_v2-1
+91,India,Tamil Nadu,Nilgiris,Doddabetta,2637,11.4,76.74,Doddabetta Trek,Easy,1,5,Ooty,Year-round,No,,,99,500,Trek,Medium,No,No,,uploaded_v2-1
+92,India,Karnataka,Chikkaballapur,Skandagiri,1450,13.42,77.68,Skandagiri Trek,Easy-Moderate,1,8,Kalavara,Oct-Feb,No,,,99,1200,Trek,Medium,No,No,,uploaded_v2-1
+93,India,Karnataka,Kodagu (Western Ghats),Brahmagiri,1608,11.95,75.95,Brahmagiri Trek,Moderate,1,12,Irpu,Nov-Feb,Yes,,,92,200,Trek,Medium,No,No,,uploaded_v2-1
+94,India,Karnataka,Shivamogga (Western Ghats),Kodachadri,1343,13.86,74.88,Kodachadri Trek,Moderate,1,14,Nagodi,Oct-Feb,No,,,97,500,Trek,Medium,No,No,,uploaded_v2-1
+95,India,Rajasthan,Aravalli (Sirohi),Guru Shikhar,1722,24.65,72.78,Guru Shikhar Trek,Easy,1,6,Mount Abu,Year-round,No,,,99,200,Trek,Medium,No,No,,uploaded_v2-1
+96,India,Himachal Pradesh,Kinnaur,Leo Pargial,6791,31.78,78.72,Leo Pargial Climb,Hard,14,50,Nako,Jun-Sep,Yes,AD,Unknown,35,2,Peak Climbing,Medium,No,No,Yes,uploaded_v2-1
+97,India,Himachal Pradesh,Lahaul-Spiti,Kanamo Peak,5964,32.1,78.1,Kanamo Peak Climb,Moderate,10,30,Kibber,Jun-Sep,Yes,PD,Unknown,65,8,Peak Climbing,Medium,No,No,Yes,uploaded_v2-1
+98,India,Arunachal Pradesh,West Kameng,Kangto,7060,27.87,92.55,Kangto Expedition,Extreme,35,100,Bomdila,Apr-May;Oct-Nov,Yes,D,Unknown,20,1,Expedition,Medium,No,No,Yes,uploaded_v2-1
+99,India,Himachal Pradesh,Chamba,Manimahesh Kailash,5653,32.4,76.58,Manimahesh Yatra Trek,Moderate,3,26,Hadsar,Aug-Sep,No,,,90,400,Trek,Medium,No,No,,uploaded_v2-1
+100,India,Uttarakhand,Garhwal (Uttarkashi),Lamkhaga Pass,5282,31.3,78.62,Lamkhaga Pass Trek,Difficult,9,55,Harsil,Jun;Sep,Yes,,,70,60,Trek,Medium,No,No,,uploaded_v2-1
+101,Nepal,Koshi,Khumbu (Solukhumbu),Mount Everest,8849,27.9881,86.925,Everest Expedition,Extreme,60,130,Everest Base Camp,Apr-May,Yes,AD,1953,66,50,Expedition,High,Yes,Yes,Yes,uploaded_v2-1
+102,Nepal,Koshi,Khumbu (Solukhumbu),Lhotse,8516,27.9617,86.9331,Lhotse Expedition,Extreme,55,130,Everest Base Camp,Apr-May,Yes,AD,1956,55,15,Expedition,High,Yes,No,Yes,uploaded_v2-1
+103,Nepal,Koshi,Makalu Barun (Sankhuwasabha),Makalu,8485,27.8897,87.0886,Makalu Expedition,Extreme,55,150,Makalu Base Camp,Apr-May,Yes,D,1955,30,8,Expedition,High,Yes,No,Yes,uploaded_v2-1
+104,Nepal,Koshi,Khumbu (Solukhumbu),Cho Oyu,8188,28.0942,86.6608,Cho Oyu Expedition,Extreme,45,90,Cho Oyu Base Camp,Sep-Oct,Yes,PD,1954,60,20,Expedition,High,Yes,No,Yes,uploaded_v2-1
+105,Nepal,Gandaki,Dhaulagiri (Myagdi),Dhaulagiri I,8167,28.6967,83.4956,Dhaulagiri Expedition,Extreme,50,110,Dhaulagiri Base Camp,Apr-May,Yes,AD,1960,40,12,Expedition,High,Yes,No,Yes,uploaded_v2-1
+106,Nepal,Gandaki,Manaslu (Gorkha),Manaslu,8163,28.5497,84.5597,Manaslu Expedition,Extreme,45,180,Manaslu Base Camp,Sep-Oct,Yes,AD,1956,55,30,Expedition,High,Yes,No,Yes,uploaded_v2-1
+107,Nepal,Gandaki,Annapurna (Kaski/Manang),Annapurna I,8091,28.5956,83.8203,Annapurna I Expedition,Extreme,50,115,Annapurna Base Camp,Apr-May,Yes,D,1950,30,6,Expedition,High,Yes,No,Yes,uploaded_v2-1
+108,Nepal,Koshi,Kanchenjunga (Taplejung),Kangchenjunga,8586,27.7025,88.1475,Kangchenjunga Expedition (Nepal side),Extreme,60,220,Pangpema,Apr-May,Yes,D,1955,30,4,Expedition,High,Yes,No,Yes,uploaded_v2-1
+109,Nepal,Koshi,Khumbu (Solukhumbu),Ama Dablam,6812,27.8617,86.8614,Ama Dablam Expedition,Hard,30,90,Ama Dablam Base Camp,Mar-May;Sep-Nov,Yes,D,1961,60,25,Expedition,High,No,No,Yes,uploaded_v2-1
+110,Nepal,Koshi,Khumbu (Solukhumbu),Pumori,7161,28.0139,86.8256,Pumori Expedition,Extreme,40,130,Pumori Base Camp,Apr-May;Sep-Oct,Yes,D,1962,45,8,Expedition,High,No,No,Yes,uploaded_v2-1
+111,Nepal,Koshi,Khumbu (Solukhumbu),Nuptse,7861,27.9667,86.8833,Nuptse Expedition,Extreme,45,130,Everest Base Camp,Apr-May,Yes,D,1961,40,3,Expedition,High,No,No,Yes,uploaded_v2-1
+112,Nepal,Koshi,Makalu Barun (Sankhuwasabha),Baruntse,7129,27.8717,86.9767,Baruntse Expedition,Hard,35,140,Baruntse Base Camp,Apr-May;Oct-Nov,Yes,AD,1954,50,6,Expedition,High,No,No,Yes,uploaded_v2-1
+113,Nepal,Koshi,Khumbu (Solukhumbu),Gyachung Kang,7952,28.0975,86.7433,Gyachung Kang Expedition,Extreme,45,130,Gyachung Kang Base Camp,Sep-Oct,Yes,D,1964,30,1,Expedition,High,No,No,Yes,uploaded_v2-1
+114,Nepal,Gandaki,Annapurna (Manang),Annapurna II,7937,28.5344,84.1228,Annapurna II Expedition,Extreme,40,110,Annapurna II Base Camp,Apr-May,Yes,D,1960,25,1,Expedition,High,No,No,Yes,uploaded_v2-1
+115,Nepal,Gandaki,Annapurna (Manang),Annapurna III,7555,28.5847,84.0,Annapurna III Expedition,Extreme,40,110,Annapurna Base Camp,Apr-May,Yes,D,1961,25,1,Expedition,High,No,No,Yes,uploaded_v2-1
+116,Nepal,Gandaki,Annapurna (Manang),Annapurna IV,7525,28.5333,84.0833,Annapurna IV Expedition,Extreme,40,110,Annapurna Base Camp,Apr-May,Yes,D,1955,30,1,Expedition,High,No,No,Yes,uploaded_v2-1
+117,Nepal,Gandaki,Annapurna (Kaski),Annapurna South,7219,28.5194,83.8092,Annapurna South Expedition,Extreme,35,115,Annapurna Base Camp,Apr-May;Oct-Nov,Yes,D,1964,30,2,Expedition,High,No,No,Yes,uploaded_v2-1
+118,Nepal,Gandaki,Annapurna (Manang),Gangapurna,7455,28.6,83.9667,Gangapurna Expedition,Extreme,35,110,Gangapurna Base Camp,Apr-May;Oct-Nov,Yes,D,1965,30,1,Expedition,High,No,No,Yes,uploaded_v2-1
+119,Nepal,Gandaki,Annapurna (Kaski),Machapuchare,6993,28.4953,83.9489,Machapuchare (summit banned),Extreme,0,0,Machapuchare Base Camp,Not applicable,No,D,Unclimbed,0,0,Expedition,High,No,No,No,uploaded_v2-1
+120,Nepal,Gandaki,Nar Phu (Manang),Himlung Himal,7126,28.6333,84.15,Himlung Himal Expedition,Hard,35,120,Himlung Base Camp,Apr-May;Sep-Oct,Yes,AD,1992,70,5,Expedition,High,No,No,Yes,uploaded_v2-1
+121,Nepal,Bagmati,Ganesh Himal (Rasuwa),Ganesh I,7422,28.3944,85.1,Ganesh I Expedition,Extreme,35,90,Ganesh Base Camp,Oct-Nov,Yes,D,1955,25,1,Expedition,High,No,No,Yes,uploaded_v2-1
+122,Nepal,Bagmati,Langtang (Rasuwa),Langtang Lirung,7234,28.26,85.52,Langtang Lirung Expedition,Extreme,30,65,Langtang Lirung Base Camp,Apr-May;Oct-Nov,Yes,D,1978,30,2,Expedition,High,No,No,Yes,uploaded_v2-1
+123,Nepal,Gandaki,Dhaulagiri (Myagdi),Putha Hiunchuli,7246,28.73,83.02,Putha Hiunchuli Expedition,Hard,30,100,Putha Hiunchuli Base Camp,Apr-May;Sep-Oct,Yes,AD,1954,50,3,Expedition,High,No,No,Yes,uploaded_v2-1
+124,Nepal,Sudurpashchim,Api Himal (Darchula),Api,7132,30.0,80.88,Api Expedition,Extreme,35,110,Api Base Camp,Apr-May;Sep-Oct,Yes,D,1960,25,1,Expedition,High,No,No,Yes,uploaded_v2-1
+125,Nepal,Sudurpashchim,Saipal (Bajhang),Saipal,7031,29.85,81.72,Saipal Expedition,Extreme,35,100,Saipal Base Camp,Apr-May;Sep-Oct,Yes,D,1963,30,1,Expedition,High,No,No,Yes,uploaded_v2-1
+126,Nepal,Koshi,Kanchenjunga (Taplejung),Jannu,7710,27.68,88.04,Jannu Expedition,Extreme,45,200,Jannu Base Camp,Apr-May;Oct-Nov,Yes,TD,1962,25,1,Expedition,High,No,No,Yes,uploaded_v2-1
+127,Nepal,Koshi,Makalu Barun (Sankhuwasabha),Chamlang,7319,27.77,86.98,Chamlang Expedition,Extreme,35,140,Chamlang Base Camp,Apr-May;Oct-Nov,Yes,D,1962,30,1,Expedition,High,No,No,Yes,uploaded_v2-1
+128,Nepal,Koshi,Khumbu (Solukhumbu),Lhotse Shar,8383,27.96,86.94,Lhotse Shar Expedition,Extreme,55,130,Everest Base Camp,Apr-May,Yes,D,1970,25,1,Expedition,High,No,No,Yes,uploaded_v2-1
+129,Nepal,Koshi,Khumbu (Solukhumbu),Island Peak (Imja Tse),6189,27.9231,86.9378,Island Peak Climb,Moderate,16,110,Island Peak Base Camp,Mar-May;Sep-Nov,Yes,PD,1953,75,120,Peak Climbing,High,No,No,Yes,uploaded_v2-1
+130,Nepal,Koshi,Khumbu (Solukhumbu),Mera Peak,6476,27.7167,86.8667,Mera Peak Climb,Moderate,16,120,Khare,Mar-May;Oct-Nov,Yes,PD,1953,90,100,Peak Climbing,High,No,No,Yes,uploaded_v2-1
+131,Nepal,Koshi,Khumbu (Solukhumbu),Lobuche East,6119,27.97,86.81,Lobuche East Climb,Moderate,16,120,Lobuche East Base Camp,Mar-May;Sep-Nov,Yes,PD,1984,80,60,Peak Climbing,High,No,No,Yes,uploaded_v2-1
+132,Nepal,Koshi,Khumbu (Solukhumbu),Pokalde,5806,27.92,86.82,Pokalde Peak Climb,Easy-Moderate,12,100,Dingboche,Mar-May;Sep-Nov,Yes,F,1953,90,20,Peak Climbing,High,No,No,Yes,uploaded_v2-1
+133,Nepal,Bagmati,Langtang (Rasuwa),Yala Peak,5732,28.25,85.6,Yala Peak Climb,Easy-Moderate,9,65,Kyanjin Gompa,Mar-May;Sep-Nov,Yes,F,Unknown,85,30,Peak Climbing,Medium,No,No,Yes,uploaded_v2-1
+134,Nepal,Bagmati,Langtang (Rasuwa),Naya Kanga,5844,28.2,85.7,Naya Kanga Climb,Moderate,10,70,Kyanjin Gompa,Mar-May;Sep-Nov,Yes,PD,Unknown,80,25,Peak Climbing,Medium,No,No,Yes,uploaded_v2-1
+135,Nepal,Bagmati,Rolwaling (Dolakha),Ramdung Peak,5930,27.88,86.39,Ramdung Peak Climb,Moderate,15,100,Ramdung Base Camp,Mar-May;Oct-Nov,Yes,PD,Unknown,75,5,Peak Climbing,Medium,No,No,Yes,uploaded_v2-1
+136,Nepal,Bagmati,Rolwaling (Dolakha),Parchamo,6273,27.93,86.43,Parchamo Peak Climb,Hard,18,110,Parchamo Base Camp,Mar-May;Oct-Nov,Yes,AD,Unknown,70,4,Peak Climbing,Medium,No,No,Yes,uploaded_v2-1
+137,Nepal,Gandaki,Annapurna (Manang),Chulu West,6419,28.65,84.03,Chulu West Climb,Hard,18,200,Chulu West Base Camp,Mar-May;Sep-Nov,Yes,AD,Unknown,75,15,Peak Climbing,Medium,No,No,Yes,uploaded_v2-1
+138,Nepal,Gandaki,Annapurna (Manang),Pisang Peak,6091,28.64,84.1,Pisang Peak Climb,Moderate,17,190,Pisang Peak Base Camp,Mar-May;Sep-Nov,Yes,PD,1955,80,25,Peak Climbing,High,No,No,Yes,uploaded_v2-1
+139,Nepal,Gandaki,Annapurna Sanctuary (Kaski),Tent Peak (Tharpu Chuli),5663,28.53,83.87,Tent Peak Climb,Moderate,12,100,Annapurna Base Camp,Mar-May;Oct-Nov,Yes,PD,1965,75,5,Peak Climbing,High,No,No,Yes,uploaded_v2-1
+140,Nepal,Gandaki,Annapurna Sanctuary (Kaski),Singu Chuli (Fluted Peak),6501,28.52,83.88,Singu Chuli Climb,Hard,14,100,Annapurna Base Camp,Mar-May;Oct-Nov,Yes,AD,Unknown,60,3,Peak Climbing,Medium,No,No,Yes,uploaded_v2-1
+141,Nepal,Gandaki,Annapurna (Manang),Thorong Peak,5751,28.79,83.92,Thorong Peak Climb,Easy-Moderate,14,160,Thorong Phedi,Mar-May;Sep-Nov,Yes,F,Unknown,80,10,Peak Climbing,Medium,No,No,Yes,uploaded_v2-1
+142,Nepal,Gandaki,Annapurna (Kaski),Hiunchuli,6441,28.5,83.8,Hiunchuli Climb,Hard,14,100,Hiunchuli Base Camp,Mar-May;Oct-Nov,Yes,AD,Unknown,55,3,Peak Climbing,Medium,No,No,Yes,uploaded_v2-1
+143,Nepal,Gandaki,Annapurna (Kaski),Mardi Himal Peak,5587,28.48,83.96,Mardi Himal Peak Climb,Moderate,10,60,Mardi Himal Base Camp,Mar-May;Oct-Nov,Yes,F,Unknown,75,10,Peak Climbing,Medium,No,No,Yes,uploaded_v2-1
+144,Nepal,Gandaki,Dhaulagiri (Myagdi),Dhampus Peak,6012,28.72,83.5,Dhampus Peak Climb,Moderate,18,150,Dhaulagiri Base Camp,Apr-May;Oct-Nov,Yes,PD,Unknown,65,5,Peak Climbing,Medium,No,No,Yes,uploaded_v2-1
+145,Nepal,Gandaki,Dhaulagiri (Myagdi),Tukuche Peak,6920,28.7,83.4,Tukuche Peak Climb,Hard,20,150,Tukuche Base Camp,Apr-May;Oct-Nov,Yes,AD,Unknown,50,3,Peak Climbing,Medium,No,No,Yes,uploaded_v2-1
+146,Nepal,Koshi,Khumbu (Solukhumbu),Kwangde Ri,6011,27.8,86.7,Kwangde Ri Climb,Moderate,14,100,Thame,Mar-May;Oct-Nov,Yes,PD,Unknown,65,3,Peak Climbing,Medium,No,No,Yes,uploaded_v2-1
+147,Nepal,Koshi,Khumbu (Solukhumbu),Cholatse,6440,27.9,86.77,Cholatse Climb,Hard,18,120,Cholatse Base Camp,Mar-May;Oct-Nov,Yes,D,Unknown,45,5,Peak Climbing,Medium,No,No,Yes,uploaded_v2-1
+148,Nepal,Koshi,Khumbu (Solukhumbu),Thamserku,6608,27.79,86.72,Thamserku Expedition,Hard,20,100,Thamserku Base Camp,Mar-May;Oct-Nov,Yes,D,1964,50,3,Expedition,High,No,No,Yes,uploaded_v2-1
+149,Nepal,Koshi,Khumbu (Solukhumbu),Kangtega,6782,27.8,86.82,Kangtega Expedition,Hard,20,100,Kangtega Base Camp,Mar-May;Oct-Nov,Yes,D,1963,50,3,Expedition,High,No,No,Yes,uploaded_v2-1
+150,Nepal,Koshi,Khumbu (Solukhumbu),Taboche,6495,27.83,86.75,Taboche Climb,Hard,18,110,Taboche Base Camp,Mar-May;Oct-Nov,Yes,D,Unknown,45,2,Peak Climbing,Medium,No,No,Yes,uploaded_v2-1
+151,Nepal,Koshi,Khumbu (Solukhumbu),Kusum Kanguru,6367,27.73,86.8,Kusum Kanguru Climb,Hard,18,100,Kusum Kanguru Base Camp,Mar-May;Oct-Nov,Yes,D,Unknown,45,2,Peak Climbing,Medium,No,No,Yes,uploaded_v2-1
+152,Nepal,Gandaki,Dhaulagiri (Myagdi),Dhaulagiri II,7751,28.74,83.44,Dhaulagiri II Expedition,Extreme,45,120,Dhaulagiri Base Camp,Apr-May;Oct-Nov,Yes,D,1971,25,1,Expedition,High,No,No,Yes,uploaded_v2-1
+153,Nepal,Gandaki,Dhaulagiri (Myagdi),Dhaulagiri III,7715,28.72,83.42,Dhaulagiri III Expedition,Extreme,45,120,Dhaulagiri Base Camp,Apr-May;Oct-Nov,Yes,D,1973,25,1,Expedition,High,No,No,Yes,uploaded_v2-1
+154,Nepal,Koshi,Makalu Barun (Sankhuwasabha),Makalu II (Kangchungtse),7678,27.86,87.11,Makalu II Expedition,Extreme,45,150,Makalu Base Camp,Apr-May;Oct-Nov,Yes,D,1954,25,1,Expedition,High,No,No,Yes,uploaded_v2-1
+155,Nepal,Koshi,Kanchenjunga (Taplejung),Yalung Kang (Kangchenjunga West),8505,27.7,88.12,Yalung Kang Expedition,Extreme,55,220,Kangchenjunga Base Camp,Apr-May,Yes,D,1973,25,1,Expedition,High,No,No,Yes,uploaded_v2-1
+156,Nepal,Gandaki,Annapurna (Manang),Kang Guru,6981,28.63,84.2,Kang Guru Climb,Hard,20,150,Kang Guru Base Camp,Apr-May;Sep-Oct,Yes,AD,Unknown,45,2,Peak Climbing,Medium,No,No,Yes,uploaded_v2-1
+157,Nepal,Gandaki,Dhaulagiri (Myagdi),Nilgiri North,7061,28.75,83.7,Nilgiri North Expedition,Hard,30,120,Nilgiri Base Camp,Apr-May;Oct-Nov,Yes,D,Unknown,35,1,Expedition,Medium,No,No,Yes,uploaded_v2-1
+158,Nepal,Gandaki,Annapurna (Manang),Tilicho Peak,7134,28.63,83.9,Tilicho Peak Expedition,Extreme,35,150,Tilicho Base Camp,Apr-May;Oct-Nov,Yes,D,Unknown,30,1,Expedition,Medium,No,No,Yes,uploaded_v2-1
+159,Nepal,Bagmati,Rolwaling (Dolakha),Gaurishankar,7134,27.96,86.17,Gaurishankar Expedition,Extreme,40,120,Gaurishankar Base Camp,Apr-May;Oct-Nov,Yes,D,Unknown,20,1,Expedition,Medium,No,No,Yes,uploaded_v2-1
+160,Nepal,Bagmati,Langtang (Rasuwa),Dorje Lakpa,6966,28.1,85.7,Dorje Lakpa Expedition,Hard,25,80,Dorje Lakpa Base Camp,Apr-May;Oct-Nov,Yes,AD,Unknown,40,1,Expedition,Medium,No,No,Yes,uploaded_v2-1
+161,Nepal,Bagmati,Langtang (Rasuwa),Ganchenpo,6387,28.2,85.5,Ganchenpo Climb,Hard,20,70,Ganchenpo Base Camp,Apr-May;Oct-Nov,Yes,AD,Unknown,45,2,Peak Climbing,Medium,No,No,Yes,uploaded_v2-1
+162,Nepal,Koshi,Khumbu (Solukhumbu),Kongma Tse (Mehra Peak),5820,27.92,86.9,Kongma Tse Climb,Moderate,16,110,Chukhung,Mar-May;Oct-Nov,Yes,PD,Unknown,75,5,Peak Climbing,Medium,No,No,Yes,uploaded_v2-1
+163,Nepal,Koshi,Khumbu (Solukhumbu),Lobuche West,6145,27.96,86.79,Lobuche West Climb,Hard,16,120,Lobuche West Base Camp,Mar-May;Oct-Nov,Yes,AD,Unknown,55,4,Peak Climbing,Medium,No,No,Yes,uploaded_v2-1
+164,Nepal,Koshi,Khumbu (Solukhumbu),Kyajo Ri,6186,27.71,86.71,Kyajo Ri Climb,Hard,16,100,Kyajo Ri Base Camp,Mar-May;Oct-Nov,Yes,AD,Unknown,50,2,Peak Climbing,Medium,No,No,Yes,uploaded_v2-1
+165,Nepal,Koshi,Khumbu (Solukhumbu),Chukhung Ri,5546,27.9,86.92,Chukhung Ri Climb,Easy-Moderate,14,110,Chukhung,Mar-May;Sep-Nov,No,F,Unknown,90,30,Peak Climbing,Medium,No,No,Yes,uploaded_v2-1
+166,Nepal,Koshi,Khumbu (Solukhumbu),Everest Base Camp,5364,28.0026,86.8528,Everest Base Camp Trek,Moderate-Difficult,14,130,Lukla,Mar-May;Sep-Nov,No,,,85,3000,Trek,Medium,No,No,,uploaded_v2-1
+167,Nepal,Koshi,Khumbu (Solukhumbu),Kala Patthar,5545,27.9959,86.828,Everest Base Camp via Jiri Trek,Difficult,20,250,Jiri,Mar-May;Sep-Nov,No,,,80,300,Trek,Medium,No,No,,uploaded_v2-1
+168,Nepal,Koshi,Khumbu (Solukhumbu),Gokyo Ri,5357,27.95,86.69,Gokyo Lakes Trek,Moderate-Difficult,12,100,Lukla,Mar-May;Sep-Nov,No,,,88,800,Trek,Medium,No,No,,uploaded_v2-1
+169,Nepal,Koshi,Khumbu (Solukhumbu),Kongma La,5535,27.92,86.85,Everest Three Passes Trek,Difficult,18,160,Lukla,Mar-May;Sep-Nov,No,,,75,300,Trek,Medium,No,No,,uploaded_v2-1
+170,Nepal,Koshi,Khumbu (Solukhumbu),Everest View Hotel,3880,27.81,86.71,Everest Panorama Trek,Easy-Moderate,6,60,Lukla,Mar-May;Sep-Nov,No,,,97,400,Trek,Medium,No,No,,uploaded_v2-1
+171,Nepal,Koshi,Solu (Solukhumbu),Pikey Peak,4065,27.58,86.53,Pikey Peak Trek,Easy-Moderate,6,60,Phaplu,Mar-May;Sep-Nov,No,,,94,200,Trek,Medium,No,No,,uploaded_v2-1
+172,Nepal,Koshi,Khumbu (Solukhumbu),Renjo La,5360,27.95,86.67,Gokyo Renjo La Trek,Difficult,14,130,Lukla,Mar-May;Sep-Nov,No,,,85,300,Trek,Medium,No,No,,uploaded_v2-1
+173,Nepal,Koshi,Khumbu (Solukhumbu),Amphu Labtsa,5845,27.88,86.96,Amphu Labtsa Pass Trek,Extreme,18,150,Lukla,Apr-May;Oct-Nov,Yes,,,60,10,Trek,Medium,No,No,,uploaded_v2-1
+174,Nepal,Bagmati,Rolwaling (Dolakha),Tashi Lapcha,5755,27.9,86.45,Rolwaling Tashi Lapcha Pass Trek,Extreme,18,130,Singati,Apr-May;Oct-Nov,Yes,,,60,20,Trek,Medium,No,No,,uploaded_v2-1
+175,Nepal,Koshi,Makalu Barun (Sankhuwasabha),Makalu Base Camp,4870,27.85,87.1,Makalu Base Camp Trek,Difficult,21,140,Tumlingtar,Mar-May;Oct-Nov,No,,,75,100,Trek,Medium,No,No,,uploaded_v2-1
+176,Nepal,Gandaki,Annapurna Sanctuary (Kaski),Annapurna Base Camp,4130,28.5308,83.8781,Annapurna Base Camp Trek,Moderate,10,115,Nayapul,Mar-May;Sep-Nov,No,,,92,3000,Trek,Medium,No,No,,uploaded_v2-1
+177,Nepal,Gandaki,Annapurna (Manang),Thorong La,5416,28.7942,83.9394,Annapurna Circuit Trek,Moderate-Difficult,15,160,Besisahar,Mar-May;Sep-Nov,No,,,85,2500,Trek,Medium,No,No,,uploaded_v2-1
+178,Nepal,Gandaki,Annapurna (Kaski),Poon Hill,3210,28.4,83.6833,Ghorepani Poon Hill Trek,Easy,4,40,Nayapul,Feb-May;Sep-Dec,No,,,97,3000,Trek,Medium,No,No,,uploaded_v2-1
+179,Nepal,Gandaki,Annapurna (Kaski),Mardi Himal Base Camp,4500,28.47,83.95,Mardi Himal Trek,Moderate,5,42,Kande,Mar-May;Sep-Nov,No,,,93,800,Trek,Medium,No,No,,uploaded_v2-1
+180,Nepal,Gandaki,Annapurna (Manang),Tilicho Lake,4919,28.68,83.85,Tilicho Lake Trek,Difficult,14,200,Besisahar,Mar-May;Sep-Nov,No,,,80,500,Trek,Medium,No,No,,uploaded_v2-1
+181,Nepal,Gandaki,Annapurna (Myagdi),Khopra Danda,3660,28.52,83.6,Khopra Ridge Trek,Moderate,8,80,Nayapul,Mar-May;Oct-Nov,No,,,90,300,Trek,Medium,No,No,,uploaded_v2-1
+182,Nepal,Gandaki,Mustang,Muktinath,3800,28.8167,83.8717,Jomsom Muktinath Trek,Moderate,8,100,Nayapul,Mar-May;Sep-Nov,No,,,94,500,Trek,Medium,No,No,,uploaded_v2-1
+183,Nepal,Gandaki,Annapurna (Kaski),Panchase,2500,28.2,83.87,Panchase Trek,Easy,4,30,Pokhara,Oct-May,No,,,98,200,Trek,Medium,No,No,,uploaded_v2-1
+184,Nepal,Gandaki,Nar Phu (Manang),Kang La,5322,28.62,84.2,Nar Phu Valley Trek,Difficult,13,150,Besisahar,Apr-May;Sep-Nov,Yes,,,82,100,Trek,Medium,No,No,,uploaded_v2-1
+185,Nepal,Gandaki,Mustang,Lo Manthang,3840,29.1854,83.949,Upper Mustang Trek,Moderate,14,200,Jomsom,Mar-Nov,Yes,,,95,300,Trek,Medium,No,No,,uploaded_v2-1
+186,Nepal,Gandaki,Dhaulagiri (Myagdi),French Pass,5360,28.72,83.5,Dhaulagiri Circuit Trek,Extreme,18,155,Beni,Apr-May;Oct-Nov,No,,,70,100,Trek,Medium,No,No,,uploaded_v2-1
+187,Nepal,Gandaki,Mustang,Damodar Kunda,4890,29.05,83.65,Damodar Kunda Trek,Difficult,12,130,Jomsom,Jun-Sep,Yes,,,80,50,Trek,Medium,No,No,,uploaded_v2-1
+188,Nepal,Bagmati,Langtang (Rasuwa),Kyanjin Gompa,3870,28.2167,85.5667,Langtang Valley Trek,Moderate,8,65,Syabrubesi,Mar-May;Sep-Nov,No,,,94,1000,Trek,Medium,No,No,,uploaded_v2-1
+189,Nepal,Bagmati,Langtang (Rasuwa),Gosaikunda,4380,28.0833,85.4167,Gosaikunda Trek,Moderate,7,50,Dhunche,Mar-May;Sep-Nov,No,,,92,600,Trek,Medium,No,No,,uploaded_v2-1
+190,Nepal,Bagmati,Helambu (Sindhupalchok),Tharepati,3690,28.05,85.53,Helambu Circuit Trek,Easy-Moderate,6,60,Sundarijal,Mar-May;Sep-Nov,No,,,96,400,Trek,Medium,No,No,,uploaded_v2-1
+191,Nepal,Bagmati,Langtang (Rasuwa),Gatlang,3165,28.2,85.2,Tamang Heritage Trail,Easy-Moderate,8,70,Syabrubesi,Mar-May;Sep-Nov,No,,,95,200,Trek,Medium,No,No,,uploaded_v2-1
+192,Nepal,Bagmati,Langtang (Rasuwa),Ganja La,5122,28.17,85.62,Ganja La Pass Trek,Difficult,12,90,Syabrubesi,Apr-May;Oct-Nov,No,,,75,50,Trek,Medium,No,No,,uploaded_v2-1
+193,Nepal,Gandaki,Manaslu (Gorkha),Larkya La,5106,28.47,84.55,Manaslu Circuit Trek,Difficult,14,177,Machha Khola,Mar-May;Sep-Nov,Yes,,,85,600,Trek,Medium,No,No,,uploaded_v2-1
+194,Nepal,Gandaki,Tsum Valley (Gorkha),Mu Gompa,3700,28.6,85.0,Tsum Valley Trek,Moderate,14,120,Machha Khola,Mar-May;Sep-Nov,Yes,,,88,250,Trek,Medium,No,No,,uploaded_v2-1
+195,Nepal,Karnali,Dolpo (Dolpa),Shey Gompa,4500,29.4,82.8,Upper Dolpo Trek,Difficult,21,180,Juphal,May-Oct,Yes,,,85,100,Trek,Medium,No,No,,uploaded_v2-1
+196,Nepal,Karnali,Dolpo (Dolpa),Phoksundo Lake,3611,29.2,82.94,Lower Dolpo Phoksundo Trek,Moderate,10,100,Juphal,Apr-Nov,No,,,92,150,Trek,Medium,No,No,,uploaded_v2-1
+197,Nepal,Karnali,Rara (Mugu),Rara Lake,2990,29.5253,82.0842,Rara Lake Trek,Moderate,8,110,Jumla,Apr-Jun;Sep-Nov,No,,,93,150,Trek,Medium,No,No,,uploaded_v2-1
+198,Nepal,Sudurpashchim,Khaptad (Bajhang),Khaptad Baba Ashram,3300,29.35,81.15,Khaptad National Park Trek,Easy-Moderate,6,70,Silgadhi,Mar-Jun;Sep-Nov,No,,,94,50,Trek,Medium,No,No,,uploaded_v2-1
+199,Nepal,Koshi,Kanchenjunga (Taplejung),Pangpema,5140,27.8264,88.13,Kangchenjunga North Base Camp Trek,Extreme,24,220,Taplejung,Mar-May;Oct-Nov,Yes,,,75,100,Trek,Medium,No,No,,uploaded_v2-1
+200,Nepal,Koshi,Kanchenjunga (Taplejung),Oktang,4730,27.7,88.05,Kangchenjunga South Base Camp Trek,Extreme,25,200,Taplejung,Mar-May;Oct-Nov,Yes,,,75,60,Trek,Medium,No,No,,uploaded_v2-1
+201,Nepal,Bagmati,Kathmandu Valley,Shivapuri Peak,2732,27.83,85.4,Shivapuri Trek,Easy,1,12,Budhanilkantha,Oct-Dec;Mar-May,No,,,99,500,Trek,Medium,No,No,,uploaded_v2-1
+202,Nepal,Bagmati,Dolakha,Kalinchowk,3842,27.7,86.0,Kalinchowk Bhagwati Trek,Easy,2,15,Charikot,Nov-Apr,No,,,97,100,Trek,Medium,No,No,,uploaded_v2-1
+203,Nepal,Bagmati,Helambu (Sindhupalchok),Panch Pokhari,4100,28.05,85.75,Panch Pokhari Trek,Moderate,7,75,Chautara,Mar-May;Sep-Nov,No,,,90,100,Trek,Medium,No,No,,uploaded_v2-1
+204,Nepal,Bagmati,Kathmandu Valley,Nagarkot,2175,27.72,85.52,Chisapani Nagarkot Trek,Easy,3,30,Sundarijal,Oct-Dec;Mar-May,No,,,99,500,Trek,Medium,No,No,,uploaded_v2-1
+205,Pakistan,Gilgit-Baltistan,Karakoram (Baltoro),K2,8611,35.8825,76.5133,K2 Expedition,Extreme,60,160,K2 Base Camp,Jun-Aug,Yes,TD,1954,30,12,Expedition,High,Yes,No,Yes,uploaded_v2-1
+206,Pakistan,Gilgit-Baltistan,Nanga Parbat (Diamer),Nanga Parbat,8126,35.2375,74.5892,Nanga Parbat Expedition,Extreme,55,60,Nanga Parbat Base Camp,Jun-Aug,Yes,D,1953,25,5,Expedition,High,Yes,No,Yes,uploaded_v2-1
+207,Pakistan,Gilgit-Baltistan,Karakoram (Baltoro),Gasherbrum I,8080,35.7244,76.6961,Gasherbrum I Expedition,Extreme,50,130,Gasherbrum Base Camp,Jun-Aug,Yes,D,1958,30,5,Expedition,High,Yes,No,Yes,uploaded_v2-1
+208,Pakistan,Gilgit-Baltistan,Karakoram (Baltoro),Broad Peak,8051,35.8117,76.5653,Broad Peak Expedition,Extreme,50,150,Broad Peak Base Camp,Jun-Aug,Yes,AD,1957,35,8,Expedition,High,Yes,No,Yes,uploaded_v2-1
+209,Pakistan,Gilgit-Baltistan,Karakoram (Baltoro),Gasherbrum II,8035,35.7583,76.6533,Gasherbrum II Expedition,Extreme,50,130,Gasherbrum Base Camp,Jun-Aug,Yes,AD,1956,50,8,Expedition,High,Yes,No,Yes,uploaded_v2-1
+210,Pakistan,Gilgit-Baltistan,Karakoram (Nagar),Rakaposhi,7788,36.1394,74.4894,Rakaposhi Expedition,Extreme,35,40,Rakaposhi Base Camp,Jun-Jul,Yes,D,1958,30,2,Expedition,High,No,No,Yes,uploaded_v2-1
+211,Pakistan,Gilgit-Baltistan,Karakoram (Baltoro),Masherbrum,7821,35.6417,76.3067,Masherbrum Expedition,Extreme,45,130,Masherbrum Base Camp,Jun-Aug,Yes,D,1960,15,1,Expedition,High,No,No,Yes,uploaded_v2-1
+212,Pakistan,Gilgit-Baltistan,Karakoram (Baltoro),K2 Base Camp,5150,35.83,76.5,K2 Base Camp Concordia Trek,Difficult,21,200,Askole,Jun-Aug,Yes,,,85,60,Trek,High,No,No,,uploaded_v2-1
+213,Pakistan,Gilgit-Baltistan,Nanga Parbat (Diamer),Fairy Meadows,3300,35.3833,74.5833,Fairy Meadows Beyal Camp Trek,Easy-Moderate,3,24,Raikot Bridge,Jun-Sep,No,,,95,200,Trek,High,No,No,,uploaded_v2-1
+214,China,Tibet,Himalaya (Tingri),Shishapangma,8027,28.3525,85.7789,Shishapangma Expedition,Extreme,45,60,Shishapangma Base Camp,Apr-May;Sep-Oct,Yes,AD,1964,50,10,Expedition,High,Yes,No,Yes,uploaded_v2-1
+215,China,Sichuan,Daxue Shan,Minya Konka (Gongga),7556,29.5956,101.8794,Minya Konka Expedition,Extreme,30,60,Minya Konka Base Camp,Oct-Nov,Yes,AD,1932,30,2,Expedition,High,No,No,Yes,uploaded_v2-1
+216,China,Xinjiang,Pamir,Muztagh Ata,7546,38.2783,75.115,Muztagh Ata Expedition,Hard,25,40,Muztagh Ata Base Camp,Jun-Aug,Yes,PD,1956,60,20,Expedition,High,No,No,Yes,uploaded_v2-1
+217,China,Tibet,Ngari,Mount Kailash,6638,31.0667,81.3117,Mount Kailash Kora,Moderate-Difficult,3,52,Darchen,May-Sep,Yes,,Unclimbed,95,300,Trek,High,No,No,,uploaded_v2-1
+218,Kyrgyzstan,Issyk-Kul,Tian Shan,Khan Tengri,7010,42.2167,80.1833,Khan Tengri Expedition,Extreme,30,60,Khan Tengri Base Camp,Jul-Aug,Yes,AD,1931,50,5,Expedition,High,No,No,Yes,uploaded_v2-1
+219,Kyrgyzstan,Osh,Trans-Alay (Pamir),Lenin Peak,7134,39.3428,72.8764,Lenin Peak Expedition,Hard,25,40,Lenin Peak Base Camp,Jul-Aug,Yes,PD,1928,65,30,Expedition,High,No,No,Yes,uploaded_v2-1
+220,Tajikistan,Gorno-Badakhshan,Pamir,Ismoil Somoni Peak,7495,38.9428,72.0175,Ismoil Somoni Expedition,Extreme,30,50,Moskvina Base Camp,Jul-Aug,Yes,AD,1933,40,5,Expedition,High,No,No,Yes,uploaded_v2-1
+221,Kyrgyzstan,Issyk-Kul,Tian Shan,Jengish Chokusu (Pobeda),7439,42.0333,80.1333,Pobeda Peak Expedition,Extreme,35,70,Pobeda Base Camp,Jul-Aug,Yes,D,1938,25,1,Expedition,High,No,No,Yes,uploaded_v2-1
+222,Russia,Altai Republic,Altai,Belukha,4506,49.8069,86.5917,Belukha Climb,Hard,10,60,Akkem Lake,Jul-Aug,Yes,PD,1914,60,20,Peak Climbing,High,No,No,Yes,uploaded_v2-1
+223,Bhutan,Paro,Himalaya,Jomolhari,7326,27.8194,89.2733,Jomolhari Trek,Moderate-Difficult,8,110,Drukgyel Dzong,Mar-May;Sep-Nov,Yes,,,85,60,Trek,High,No,No,,uploaded_v2-1
+224,Bhutan,Lunana,Himalaya,Rinchen Zoe La,5320,28.05,90.25,Snowman Trek,Extreme,25,350,Drukgyel Dzong,Sep-Oct,Yes,,,40,10,Trek,High,No,No,,uploaded_v2-1
+225,Bhutan,Gasa,Himalaya,Gangkhar Puensum,7570,28.0317,90.455,Gangkhar Puensum (climbing banned),Extreme,0,0,Not applicable,Not applicable,No,D,Unclimbed,0,0,Expedition,High,No,No,No,uploaded_v2-1
+226,Sri Lanka,Central,Peak Wilderness,Adam's Peak (Sri Pada),2243,6.8096,80.4994,Adam's Peak Pilgrimage Trek,Easy,1,10,Dalhousie,Dec-May,No,,,98,2000,Summit Trek,High,No,No,Yes,uploaded_v2-1
+227,Tanzania,Kilimanjaro Region,Kilimanjaro National Park,Kilimanjaro,5895,-3.0674,37.3556,Kilimanjaro Machame Route,Moderate-Difficult,7,62,Machame Gate,Jan-Mar;Jun-Oct,Yes,,1889,65,500,Summit Trek,High,No,Yes,Yes,uploaded_v2-1
+228,Tanzania,Kilimanjaro Region,Kilimanjaro National Park,Kilimanjaro,5895,-3.0674,37.3556,Kilimanjaro Lemosho Route,Moderate-Difficult,8,70,Lemosho Glades,Jan-Mar;Jun-Oct,Yes,,1889,75,450,Summit Trek,High,No,Yes,Yes,uploaded_v2-1
+229,Tanzania,Kilimanjaro Region,Kilimanjaro National Park,Kilimanjaro,5895,-3.0674,37.3556,Kilimanjaro Marangu Route,Moderate,6,72,Marangu Gate,Jan-Mar;Jun-Oct,Yes,,1889,55,400,Summit Trek,High,No,Yes,Yes,uploaded_v2-1
+230,Tanzania,Kilimanjaro Region,Kilimanjaro National Park,Kilimanjaro,5895,-3.0674,37.3556,Kilimanjaro Rongai Route,Moderate,7,79,Rongai Gate,Jan-Mar;Jun-Oct,Yes,,1889,70,200,Summit Trek,High,No,Yes,Yes,uploaded_v2-1
+231,Tanzania,Kilimanjaro Region,Kilimanjaro National Park,Kilimanjaro,5895,-3.0674,37.3556,Kilimanjaro Northern Circuit,Moderate-Difficult,9,90,Lemosho Glades,Jan-Mar;Jun-Oct,Yes,,1889,90,100,Summit Trek,High,No,Yes,Yes,uploaded_v2-1
+232,Tanzania,Arusha Region,Arusha National Park,Mount Meru,4566,-3.25,36.75,Mount Meru Trek,Moderate,4,58,Momella Gate,Jun-Feb,Yes,,1904,80,100,Summit Trek,High,No,No,Yes,uploaded_v2-1
+233,Kenya,Central Kenya,Mount Kenya National Park,Mount Kenya (Batian),5199,-0.1521,37.3084,Mount Kenya Batian Climb,Hard,8,60,Shipton's Camp,Jan-Mar;Aug-Sep,Yes,AD,1899,60,20,Peak Climbing,High,No,No,Yes,uploaded_v2-1
+234,Kenya,Central Kenya,Mount Kenya National Park,Point Lenana,4985,-0.1543,37.3105,Mount Kenya Sirimon-Chogoria Trek,Moderate-Difficult,5,55,Sirimon Gate,Jan-Mar;Aug-Oct,Yes,,,80,300,Summit Trek,High,No,No,Yes,uploaded_v2-1
+235,Uganda,Western Region,Rwenzori Mountains,Margherita Peak (Mount Stanley),5109,0.3833,29.8667,Rwenzori Margherita Peak Climb,Hard,10,70,Nyabitaba,Dec-Feb;Jun-Aug,Yes,AD,1906,60,10,Peak Climbing,High,No,No,Yes,uploaded_v2-1
+236,Morocco,Marrakesh-Safi,High Atlas,Toubkal,4167,31.0592,-7.9156,Toubkal Trek,Moderate,2,20,Imlil,Mar-Jun;Sep-Nov,No,,1923,90,500,Summit Trek,High,No,No,Yes,uploaded_v2-1
+237,Cameroon,Southwest Region,Buea,Mount Cameroon,4040,4.2033,9.17,Mount Cameroon Trek,Moderate-Difficult,3,30,Buea,Nov-Apr,No,,1861,85,50,Summit Trek,High,No,No,Yes,uploaded_v2-1
+238,Ethiopia,Amhara,Simien Mountains,Ras Dashen,4550,13.2417,38.3708,Simien Mountains Trek,Moderate,7,70,Debark,Oct-Mar,Yes,,,85,50,Summit Trek,High,No,No,Yes,uploaded_v2-1
+239,South Africa,Western Cape,Table Mountain National Park,Table Mountain,1085,-33.9628,18.4098,Platteklip Gorge Hike,Easy,1,3,Platteklip Gorge Trailhead,Year-round,No,,,99,1000,Summit Trek,High,No,No,Yes,uploaded_v2-1
+240,Rwanda,Northern Province,Volcanoes National Park,Mount Karisimbi,4507,-1.5033,29.45,Karisimbi Trek,Moderate-Difficult,2,20,Kinigi,Jun-Sep;Dec-Feb,Yes,,,85,100,Summit Trek,High,No,No,Yes,uploaded_v2-1
+241,Uganda,Eastern Region,Mount Elgon National Park,Wagagai (Mount Elgon),4321,1.1333,34.5333,Mount Elgon Sasa Trail,Moderate,4,50,Budadiri,Dec-Mar;Jun-Aug,Yes,,,90,100,Summit Trek,High,No,No,Yes,uploaded_v2-1
+242,Egypt,South Sinai,Sinai Peninsula,Mount Sinai (Jebel Musa),2285,28.5392,33.975,Mount Sinai Trek,Easy,1,7,St Catherine's Monastery,Oct-Apr,No,,,98,500,Summit Trek,High,No,No,Yes,uploaded_v2-1
+243,France,Auvergne-Rhone-Alpes,Mont Blanc Massif,Mont Blanc,4806,45.8326,6.8652,Mont Blanc Gouter Route,Hard,3,15,Gouter Hut,Jun-Sep,Yes,PD,1786,50,400,Peak Climbing,High,No,No,Yes,uploaded_v2-1
+244,Switzerland,Valais,Pennine Alps,Matterhorn,4478,45.9766,7.6586,Matterhorn Hornli Ridge,Hard,3,12,Hornli Hut,Jul-Sep,No,AD,1865,60,300,Peak Climbing,High,No,No,Yes,uploaded_v2-1
+245,Switzerland,Bern,Bernese Alps,Eiger,3967,46.5775,8.0053,Eiger Mittellegi Ridge,Hard,2,10,Mittellegi Hut,Jul-Sep,No,AD,1858,60,100,Peak Climbing,High,No,No,Yes,uploaded_v2-1
+246,Switzerland,Valais,Pennine Alps,Monte Rosa (Dufourspitze),4634,45.937,7.8667,Monte Rosa Normal Route,Moderate-Difficult,3,20,Monte Rosa Hut,Jul-Sep,No,PD,1855,65,150,Peak Climbing,High,No,No,Yes,uploaded_v2-1
+247,Switzerland,Bern,Bernese Alps,Jungfrau,4158,46.5367,7.9617,Jungfrau Normal Route,Moderate,2,14,Monchsjoch Hut,Jun-Sep,No,PD,1811,75,300,Peak Climbing,High,No,No,Yes,uploaded_v2-1
+248,Italy,Aosta Valley,Graian Alps,Gran Paradiso,4061,45.5175,7.2667,Gran Paradiso Normal Route,Moderate,2,10,Vittorio Emanuele II Hut,Jun-Sep,No,PD,1860,80,400,Peak Climbing,High,No,No,Yes,uploaded_v2-1
+249,Switzerland,Graubunden,Bernina Alps,Piz Bernina,4049,46.3819,9.9082,Piz Bernina Biancograt,Hard,2,12,Tschierva Hut,Jul-Sep,No,AD,1850,60,100,Peak Climbing,High,No,No,Yes,uploaded_v2-1
+250,Switzerland,Valais,Pennine Alps,Weisshorn,4506,46.1,7.7167,Weisshorn East Ridge,Hard,3,15,Weisshorn Hut,Jul-Sep,No,AD,1861,55,60,Peak Climbing,High,No,No,Yes,uploaded_v2-1
+251,Switzerland,Valais,Mischabel,Dom,4545,46.0942,7.8583,Dom Normal Route,Moderate-Difficult,2,15,Dom Hut,Jul-Sep,No,PD,1858,70,100,Peak Climbing,High,No,No,Yes,uploaded_v2-1
+252,Switzerland,Valais,Pennine Alps,Dent Blanche,4357,46.0342,7.6117,Dent Blanche South Ridge,Hard,2,12,Rossier Hut,Jul-Sep,No,AD,1862,55,40,Peak Climbing,High,No,No,Yes,uploaded_v2-1
+253,Switzerland,Valais,Pennine Alps,Zinalrothorn,4221,46.0,7.6833,Zinalrothorn Normal Route,Hard,2,12,Rothorn Hut,Jul-Sep,No,AD,1864,60,60,Peak Climbing,High,No,No,Yes,uploaded_v2-1
+254,Italy,Aosta Valley,Pennine Alps,Lyskamm,4527,45.9217,7.835,Lyskamm Traverse,Hard,2,14,Quintino Sella Hut,Jul-Sep,No,PD,1861,65,50,Peak Climbing,High,No,No,Yes,uploaded_v2-1
+255,Switzerland,Valais,Pennine Alps,Breithorn,4164,45.94,7.75,Breithorn Normal Route,Easy-Moderate,1,8,Klein Matterhorn Station,Jun-Sep,No,F,1813,90,500,Peak Climbing,High,No,No,Yes,uploaded_v2-1
+256,Austria,Carinthia,High Tauern,Grossglockner,3798,47.0742,12.6939,Grossglockner Normal Route,Moderate,2,16,Erzherzog-Johann Hut,Jul-Sep,No,PD,1800,75,400,Peak Climbing,High,No,No,Yes,uploaded_v2-1
+257,Germany,Bavaria,Wetterstein,Zugspitze,2962,47.4211,10.9853,Zugspitze Hollental Route,Moderate,1,16,Hammersbach,Jun-Sep,No,F,1820,95,300,Summit Trek,High,No,No,Yes,uploaded_v2-1
+258,Slovenia,Upper Carniola,Julian Alps,Triglav,2864,46.3786,13.8364,Triglav Trek,Moderate,2,20,Aljazev Dom,Jul-Sep,No,F,1778,90,200,Summit Trek,High,No,No,Yes,uploaded_v2-1
+259,Greece,Thessaly,Mount Olympus,Mount Olympus (Mytikas),2918,40.085,22.3583,Olympus Mytikas Trek,Moderate,2,20,Prionia,May-Oct,No,,1913,90,300,Summit Trek,High,No,No,Yes,uploaded_v2-1
+260,United Kingdom,Scotland,Grampians,Ben Nevis,1345,56.7969,-5.0036,Ben Nevis Mountain Track,Easy-Moderate,1,16,Glen Nevis Visitor Centre,May-Sep,No,,,97,1000,Summit Trek,High,No,No,Yes,uploaded_v2-1
+261,United Kingdom,Wales,Snowdonia,Snowdon,1085,53.0685,-4.0763,Snowdon Llanberis Path,Easy,1,14,Llanberis,Apr-Oct,No,,,98,1000,Summit Trek,High,No,No,Yes,uploaded_v2-1
+262,United Kingdom,England,Lake District,Scafell Pike,978,54.4542,-3.2116,Scafell Pike Trek,Easy-Moderate,1,14,Wasdale Head,Apr-Oct,No,,,97,500,Summit Trek,High,No,No,Yes,uploaded_v2-1
+263,Italy,Sicily,Etna,Mount Etna,3357,37.751,14.9934,Etna Summit Craters Trek,Moderate,1,12,Rifugio Sapienza,May-Oct,Yes,,,85,300,Summit Trek,High,No,No,Yes,uploaded_v2-1
+264,Spain,Canary Islands,Las Canadas,Mount Teide,3715,28.2723,-16.6425,Teide Montana Blanca Trek,Moderate,1,17,Montana Blanca,Year-round,Yes,,,90,400,Summit Trek,High,No,No,Yes,uploaded_v2-1
+265,Spain,Andalusia,Sierra Nevada,Mulhacen,3479,37.0533,-3.3111,Mulhacen Trek,Moderate,2,25,Capileira,Jun-Oct,No,,,90,150,Summit Trek,High,No,No,Yes,uploaded_v2-1
+266,Spain,Aragon,Pyrenees,Aneto,3404,42.6314,0.6567,Aneto Normal Route,Moderate-Difficult,2,20,Renclusa Refuge,Jun-Sep,No,PD,1842,70,150,Peak Climbing,High,No,No,Yes,uploaded_v2-1
+267,Norway,Innlandet,Jotunheimen,Galdhopiggen,2469,61.6362,8.3125,Galdhopiggen Glacier Trek,Moderate,1,14,Spiterstulen,Jun-Sep,No,F,1850,95,200,Summit Trek,High,No,No,Yes,uploaded_v2-1
+268,Sweden,Norrbotten,Kebnekaise,Kebnekaise,2097,67.8983,18.5289,Kebnekaise Summit Trek,Moderate,2,25,Kebnekaise Mountain Station,Jul-Sep,No,F,1883,90,100,Summit Trek,High,No,No,Yes,uploaded_v2-1
+269,Sweden,Norrbotten,Kungsleden,Tjaktja Pass,1140,68.0,18.35,Kungsleden Trek,Moderate,21,440,Abisko,Jul-Sep,No,,,85,400,Trek,High,No,No,,uploaded_v2-1
+270,Iceland,Southern Region,Landmannalaugar,Hrafntinnusker,1090,63.95,-19.1,Laugavegur Trail,Moderate,4,54,Landmannalaugar,Jul-Aug,No,,,97,500,Trek,High,No,No,,uploaded_v2-1
+271,Iceland,Southeast,Oraefajokull,Hvannadalshnukur,2110,64.0,-16.65,Hvannadalshnukur Glacier Climb,Hard,1,22,Sandfell,Apr-Jun,No,PD,1891,85,200,Peak Climbing,High,No,No,Yes,uploaded_v2-1
+272,France,Auvergne-Rhone-Alpes,Mont Blanc Massif,Grand Col Ferret,2537,45.9,7.08,Tour du Mont Blanc,Moderate-Difficult,10,170,Les Houches,Jun-Sep,No,,,90,2000,Trek,High,No,No,,uploaded_v2-1
+273,France,Corsica,GR20,Breche de Capitello,2225,42.32,8.95,GR20 Trek,Difficult,15,180,Calenzana,Jun-Sep,No,,,75,500,Trek,High,No,No,,uploaded_v2-1
+274,Switzerland,Valais,Zermatt,Theodul Pass,3295,45.9372,7.7139,Tour of the Matterhorn,Moderate-Difficult,9,145,Zermatt,Jul-Sep,No,,,85,200,Trek,High,No,No,,uploaded_v2-1
+275,Spain,Castile and Leon,Camino Frances,Cruz de Ferro,1504,42.4531,-6.55,Camino de Santiago (Camino Frances),Moderate,33,780,Saint-Jean-Pied-de-Port,Apr-Jun;Sep-Oct,No,,,85,5000,Trek,High,No,No,,uploaded_v2-1
+276,Norway,Vestland,Hardangervidda,Trolltunga,1100,60.1242,6.74,Trolltunga Trek,Moderate-Difficult,1,28,Skjeggedal,Jun-Sep,No,,,95,1500,Trek,High,No,No,,uploaded_v2-1
+277,Bulgaria,Sofia Province,Rila,Musala,2925,42.1792,23.585,Musala Trek,Easy-Moderate,1,12,Borovets,Jun-Sep,No,,,97,300,Summit Trek,High,No,No,Yes,uploaded_v2-1
+278,Romania,Arges,Fagaras,Moldoveanu Peak,2544,45.6,24.7333,Moldoveanu Trek,Moderate,2,25,Podragu,Jul-Sep,No,,,93,100,Summit Trek,High,No,No,Yes,uploaded_v2-1
+279,Russia,Kabardino-Balkaria,Caucasus,Mount Elbrus,5642,43.355,42.4392,Elbrus Normal Route,Moderate-Difficult,8,30,Elbrus Base Camp,Jun-Sep,Yes,PD,1874,70,300,Expedition,High,No,Yes,Yes,uploaded_v2-1
+280,Georgia,Mtskheta-Mtianeti,Caucasus,Mount Kazbek,5054,42.6981,44.5181,Kazbek Normal Route,Moderate,4,30,Stepantsminda,Jul-Sep,No,PD,1868,65,100,Peak Climbing,High,No,No,Yes,uploaded_v2-1
+281,Turkey,Agri,Ararat,Mount Ararat,5137,39.7019,44.2983,Mount Ararat Trek,Moderate,4,40,Dogubayazit,Jul-Sep,Yes,PD,1829,65,60,Peak Climbing,High,No,No,Yes,uploaded_v2-1
+282,Iran,Mazandaran,Alborz,Mount Damavand,5610,35.9558,52.1092,Damavand Trek,Moderate,3,25,Polur,Jun-Sep,No,F,1837,70,200,Summit Trek,High,No,No,Yes,uploaded_v2-1
+283,United States,Alaska,Alaska Range,Denali,6190,63.0692,-151.007,Denali West Buttress,Extreme,21,60,Kahiltna Base Camp,May-Jul,Yes,PD,1913,50,350,Expedition,High,No,Yes,Yes,uploaded_v2-1
+284,Canada,Yukon,Saint Elias Mountains,Mount Logan,5959,60.567,-140.405,Mount Logan King Trench,Extreme,21,50,Logan Base Camp,May-Jun,Yes,AD,1925,50,15,Expedition,High,No,No,Yes,uploaded_v2-1
+285,United States,Alaska,Alaska Range,Mount Foraker,5304,62.9603,-151.3992,Foraker Sultana Ridge,Extreme,21,40,Kahiltna Base Camp,May-Jun,Yes,D,1934,30,3,Expedition,High,No,No,Yes,uploaded_v2-1
+286,United States,Alaska,Saint Elias Mountains,Mount Saint Elias,5489,60.2917,-140.9306,Mount Saint Elias Expedition,Extreme,21,60,Seward Glacier Base Camp,May-Jun,Yes,D,1897,30,2,Expedition,High,No,No,Yes,uploaded_v2-1
+287,United States,Alaska,Wrangell Mountains,Mount Blackburn,4996,61.73,-143.43,Mount Blackburn Expedition,Hard,14,40,Kennecott Base,May-Jun,Yes,AD,1912,40,3,Expedition,High,No,No,Yes,uploaded_v2-1
+288,United States,Alaska,Wrangell Mountains,Mount Sanford,4949,62.22,-144.13,Mount Sanford Expedition,Hard,12,30,Sanford Base Camp,May-Jun,Yes,PD,1938,45,3,Expedition,High,No,No,Yes,uploaded_v2-1
+289,United States,California,Sierra Nevada,Mount Whitney,4421,36.5786,-118.292,Mount Whitney Main Trail,Moderate-Difficult,2,35,Whitney Portal,Jul-Sep,Yes,,1873,50,2000,Summit Trek,High,No,No,Yes,uploaded_v2-1
+290,United States,Washington,Cascade Range,Mount Rainier,4392,46.8523,-121.7603,Mount Rainier Disappointment Cleaver,Hard,3,30,Camp Muir,Jun-Aug,Yes,PD,1870,50,300,Peak Climbing,High,No,No,Yes,uploaded_v2-1
+291,United States,California,Cascade Range,Mount Shasta,4322,41.4092,-122.1949,Mount Shasta Avalanche Gulch,Moderate-Difficult,2,20,Bunny Flat,May-Jul,Yes,PD,1854,60,200,Peak Climbing,High,No,No,Yes,uploaded_v2-1
+292,United States,Oregon,Cascade Range,Mount Hood,3429,45.3736,-121.696,Mount Hood South Side,Moderate-Difficult,1,12,Timberline Lodge,Apr-Jun,Yes,PD,1857,70,300,Peak Climbing,High,No,No,Yes,uploaded_v2-1
+293,United States,Washington,Cascade Range,Mount Baker,3286,48.7768,-121.8145,Mount Baker Coleman-Deming,Moderate-Difficult,2,20,Heliotrope Ridge,Jun-Aug,No,PD,1868,65,150,Peak Climbing,High,No,No,Yes,uploaded_v2-1
+294,United States,Wyoming,Teton Range,Grand Teton,4199,43.7411,-110.8025,Grand Teton Owen-Spalding,Hard,2,18,Lupine Meadows,Jul-Sep,Yes,AD,1898,60,150,Peak Climbing,High,No,No,Yes,uploaded_v2-1
+295,United States,Colorado,Sawatch Range,Mount Elbert,4401,39.1178,-106.4454,Mount Elbert Northeast Ridge,Moderate,1,14,Twin Lakes,Jun-Sep,No,,,95,500,Summit Trek,High,No,No,Yes,uploaded_v2-1
+296,United States,Colorado,Front Range,Longs Peak,4346,40.2549,-105.6157,Longs Peak Keyhole Route,Hard,1,23,Longs Peak Trailhead,Jul-Sep,Yes,F,1868,55,400,Peak Climbing,High,No,No,Yes,uploaded_v2-1
+297,United States,Colorado,Front Range,Pikes Peak,4302,38.8409,-105.0423,Pikes Peak Barr Trail,Moderate-Difficult,2,42,Manitou Springs,Jun-Sep,No,,1820,90,1000,Summit Trek,High,No,No,Yes,uploaded_v2-1
+298,United States,New Hampshire,White Mountains,Mount Washington,1917,44.2706,-71.3033,Mount Washington Tuckerman Ravine Trail,Moderate,1,13,Pinkham Notch,Jun-Oct,No,,1642,90,1000,Summit Trek,High,No,No,Yes,uploaded_v2-1
+299,United States,Washington,Cascade Range,Mount St. Helens,2549,46.1912,-122.1944,Mount St. Helens Monitor Ridge,Moderate-Difficult,1,16,Climbers Bivouac,May-Oct,Yes,,1853,90,500,Summit Trek,High,No,No,Yes,uploaded_v2-1
+300,United States,California,Yosemite,Half Dome,2694,37.7459,-119.5332,Half Dome Cables Hike,Difficult,1,26,Happy Isles,May-Oct,Yes,,1875,90,1000,Summit Trek,High,No,No,Yes,uploaded_v2-1
+301,Canada,British Columbia,Canadian Rockies,Mount Robson,3954,53.1108,-119.1583,Mount Robson Kain Face,Hard,3,30,Berg Lake,Jul-Aug,Yes,AD,1913,55,20,Peak Climbing,High,No,No,Yes,uploaded_v2-1
+302,Canada,British Columbia,Canadian Rockies,Mount Assiniboine,3618,50.8697,-115.65,Mount Assiniboine Northeast Ridge,Hard,3,30,Assiniboine Lodge,Jul-Sep,Yes,AD,1901,65,30,Peak Climbing,High,No,No,Yes,uploaded_v2-1
+303,United States,Maine,Appalachian Mountains,Mount Katahdin,1606,45.9044,-68.9213,Appalachian Trail Thru-Hike,Difficult,165,3540,Springer Mountain,Mar-Sep,No,,,30,3000,Trek,High,No,No,,uploaded_v2-1
+304,United States,California,Pacific Crest,Forester Pass (PCT),4009,36.785,-118.37,Pacific Crest Trail Thru-Hike,Extreme,150,4265,Campo,Apr-Sep,Yes,,,30,800,Trek,High,No,No,,uploaded_v2-1
+305,United States,California,Sierra Nevada,Forester Pass (JMT),4009,36.785,-118.37,John Muir Trail,Difficult,20,340,Happy Isles,Jul-Sep,Yes,,,70,3000,Trek,High,No,No,,uploaded_v2-1
+306,United States,Arizona,Grand Canyon,North Rim (Rim-to-Rim),2438,36.2185,-112.0512,Grand Canyon Rim-to-Rim,Difficult,2,38,South Kaibab Trailhead,May-Jun;Sep-Oct,Yes,,,90,2000,Trek,High,No,No,,uploaded_v2-1
+307,Argentina,Mendoza,Andes,Aconcagua,6961,-32.6531,-70.0109,Aconcagua Normal Route,Extreme,20,60,Plaza de Mulas,Dec-Feb,Yes,F,1897,40,300,Expedition,High,No,Yes,Yes,uploaded_v2-1
+308,Chile,Atacama,Andes,Ojos del Salado,6893,-27.1092,-68.5411,Ojos del Salado Expedition,Hard,14,40,Atacama Base Camp,Dec-Feb,Yes,F,1937,60,30,Expedition,High,No,No,Yes,uploaded_v2-1
+309,Argentina,Santa Cruz,Patagonia,Fitz Roy,3405,-49.2717,-72.9433,Fitz Roy Franco-Argentine Route,Extreme,10,30,Piedra del Fraile,Dec-Mar,Yes,TD,1952,30,10,Expedition,High,No,No,Yes,uploaded_v2-1
+310,Argentina,Santa Cruz,Patagonia,Cerro Torre,3128,-49.2933,-73.05,Cerro Torre Compressor Route,Extreme,10,30,Niponino,Dec-Feb,Yes,ED,1974,15,5,Expedition,High,No,No,Yes,uploaded_v2-1
+311,Argentina,Santa Cruz,Los Glaciares,Laguna de los Tres,1200,-49.28,-72.98,Laguna de los Tres Trek,Moderate,1,20,El Chalten,Nov-Mar,No,,,90,1500,Trek,High,No,No,,uploaded_v2-1
+312,Chile,Magallanes,Torres del Paine,Mirador Las Torres,875,-50.9667,-72.95,Torres del Paine W Trek,Moderate-Difficult,5,80,Paine Grande,Nov-Mar,Yes,,,90,1500,Trek,High,No,No,,uploaded_v2-1
+313,Chile,Magallanes,Torres del Paine,John Gardner Pass,1241,-50.93,-73.17,Torres del Paine O Circuit,Difficult,8,130,Laguna Amarga,Nov-Mar,Yes,,,85,800,Trek,High,No,No,,uploaded_v2-1
+314,Peru,Ancash,Cordillera Blanca,Huascaran Sur,6768,-9.1219,-77.6044,Huascaran Climb,Extreme,14,40,Huascaran Base Camp,Jun-Aug,Yes,AD,1932,50,30,Expedition,High,No,No,Yes,uploaded_v2-1
+315,Peru,Ancash,Cordillera Blanca,Alpamayo,5947,-8.8667,-77.6667,Alpamayo Southwest Face,Hard,10,30,Alpamayo Base Camp,Jun-Aug,Yes,AD,1951,60,20,Peak Climbing,High,No,No,Yes,uploaded_v2-1
+316,Peru,Ancash,Cordillera Huayhuash,Yerupaja,6635,-10.2717,-76.9047,Yerupaja Expedition,Extreme,20,60,Yerupaja Base Camp,Jun-Aug,Yes,D,1950,20,2,Expedition,High,No,No,Yes,uploaded_v2-1
+317,Peru,Ancash,Cordillera Huayhuash,Punta Cacananpunta,4690,-10.3,-76.85,Huayhuash Circuit Trek,Difficult,10,130,Llamac,May-Sep,Yes,,,80,300,Trek,High,No,No,,uploaded_v2-1
+318,Peru,Cusco,Vilcabamba,Salkantay Pass,4630,-13.3333,-72.5458,Salkantay Trek,Moderate-Difficult,5,74,Mollepata,May-Sep,No,,,90,1500,Trek,High,No,No,,uploaded_v2-1
+319,Peru,Cusco,Sacred Valley,Dead Woman's Pass,4215,-13.2167,-72.55,Inca Trail to Machu Picchu,Moderate,4,43,Km 82,Apr-Oct,Yes,,,97,2000,Trek,High,No,No,,uploaded_v2-1
+320,Peru,Ancash,Cordillera Blanca,Punta Union,4750,-8.9,-77.65,Santa Cruz Trek,Moderate,4,50,Vaqueria,May-Sep,Yes,,,90,800,Trek,High,No,No,,uploaded_v2-1
+321,Peru,Cusco,Vilcanota,Ausangate,6384,-13.7894,-71.2317,Ausangate Trek,Difficult,5,70,Tinki,May-Sep,No,,,85,200,Trek,High,No,No,,uploaded_v2-1
+322,Peru,Arequipa,Andes,Chachani,6057,-16.19,-71.53,Chachani Trek,Moderate-Difficult,2,12,Chachani Base Camp,May-Oct,No,F,Unknown,85,50,Summit Trek,High,No,No,Yes,uploaded_v2-1
+323,Peru,Arequipa,Andes,El Misti,5822,-16.2944,-71.4094,El Misti Trek,Moderate-Difficult,2,14,Aguada Blanca,May-Oct,No,F,Unknown,85,80,Summit Trek,High,No,No,Yes,uploaded_v2-1
+324,Ecuador,Cotopaxi,Avenue of the Volcanoes,Cotopaxi,5897,-0.6844,-78.4364,Cotopaxi Normal Route,Hard,2,10,Jose Rivas Refuge,Dec-Feb,Yes,PD,1872,60,200,Peak Climbing,High,No,No,Yes,uploaded_v2-1
+325,Ecuador,Chimborazo,Avenue of the Volcanoes,Chimborazo,6263,-1.4692,-78.8172,Chimborazo Normal Route,Hard,2,12,Whymper Refuge,Dec-Feb,Yes,PD,1880,50,100,Peak Climbing,High,No,No,Yes,uploaded_v2-1
+326,Ecuador,Pichincha,Cordillera Real,Cayambe,5790,0.0295,-77.9856,Cayambe Normal Route,Hard,2,10,Berge Refuge,Jun-Sep;Dec-Jan,Yes,PD,1880,55,50,Peak Climbing,High,No,No,Yes,uploaded_v2-1
+327,Ecuador,Napo,Cordillera Real,Antisana,5704,-0.4814,-78.1411,Antisana Normal Route,Hard,2,12,Antisana Base Camp,Dec-Feb,Yes,PD,1880,50,20,Peak Climbing,High,No,No,Yes,uploaded_v2-1
+328,Bolivia,La Paz,Cordillera Real,Illimani,6438,-16.6333,-67.7667,Illimani Normal Route,Hard,4,20,Nido de Condores,May-Sep,No,PD,1898,55,30,Peak Climbing,High,No,No,Yes,uploaded_v2-1
+329,Bolivia,La Paz,Cordillera Real,Huayna Potosi,6088,-16.2617,-68.1567,Huayna Potosi Normal Route,Moderate-Difficult,3,12,Huayna Potosi Refuge,May-Sep,No,PD,1919,65,400,Peak Climbing,High,No,No,Yes,uploaded_v2-1
+330,Bolivia,Oruro,Sajama National Park,Sajama,6542,-18.1083,-68.8833,Sajama Normal Route,Hard,4,25,Sajama Base Camp,May-Sep,Yes,PD,1939,55,50,Peak Climbing,High,No,No,Yes,uploaded_v2-1
+331,Argentina,Catamarca,Puna de Atacama,Monte Pissis,6795,-27.75,-68.8,Monte Pissis Expedition,Hard,14,40,Pissis Base Camp,Dec-Feb,Yes,F,1937,50,5,Expedition,High,No,No,Yes,uploaded_v2-1
+332,Mexico,Puebla-Veracruz,Trans-Mexican Volcanic Belt,Pico de Orizaba,5636,19.0308,-97.2694,Pico de Orizaba Jamapa Glacier,Hard,3,15,Piedra Grande,Oct-Mar,No,PD,1848,65,100,Peak Climbing,High,No,No,Yes,uploaded_v2-1
+333,Venezuela,Bolivar,Gran Sabana,Mount Roraima,2810,5.1425,-60.7611,Roraima Trek,Moderate,6,60,Paraitepui,Nov-Apr,Yes,,1884,95,100,Summit Trek,High,No,No,Yes,uploaded_v2-1
+334,Colombia,Magdalena,Sierra Nevada de Santa Marta,Ciudad Perdida,1100,11.0378,-73.925,Lost City Trek,Moderate,4,46,El Mamey,Dec-Mar,Yes,,,97,1500,Trek,High,No,No,,uploaded_v2-1
+335,Guatemala,Sacatepequez,Acatenango,Volcan Acatenango,3976,14.5014,-90.88,Acatenango Trek,Moderate,2,10,La Soledad,Nov-Apr,No,,,90,1000,Summit Trek,High,No,No,Yes,uploaded_v2-1
+336,Costa Rica,San Jose,Talamanca,Cerro Chirripo,3820,9.4844,-83.4894,Chirripo Trek,Moderate-Difficult,3,40,San Gerardo de Rivas,Dec-Apr,Yes,,,90,300,Summit Trek,High,No,No,Yes,uploaded_v2-1
+337,Japan,Yamanashi-Shizuoka,Fuji-Hakone-Izu,Mount Fuji,3776,35.3606,138.7274,Mount Fuji Yoshida Trail,Moderate,2,14,Kawaguchiko 5th Station,Jul-Sep,Yes,,663,90,2000,Summit Trek,High,No,No,Yes,uploaded_v2-1
+338,Malaysia,Sabah,Crocker Range,Mount Kinabalu,4095,6.075,116.5583,Kinabalu Summit Trail,Moderate,2,17,Timpohon Gate,Mar-Sep,Yes,,1888,85,1000,Summit Trek,High,No,No,Yes,uploaded_v2-1
+339,Indonesia,West Nusa Tenggara,Lombok,Mount Rinjani,3726,-8.4111,116.4578,Rinjani Summit Trek,Moderate-Difficult,3,30,Sembalun,Apr-Nov,Yes,,,85,500,Summit Trek,High,No,No,Yes,uploaded_v2-1
+340,Indonesia,Jambi,Barisan Mountains,Mount Kerinci,3805,-1.6967,101.2644,Kerinci Trek,Moderate-Difficult,2,20,Kersik Tuo,Jun-Sep,Yes,,,85,100,Summit Trek,High,No,No,Yes,uploaded_v2-1
+341,Taiwan,Nantou,Yushan National Park,Jade Mountain (Yushan),3952,23.47,120.9572,Yushan Main Peak Trek,Moderate,2,22,Tataka,Apr-Nov,Yes,,,90,500,Summit Trek,High,No,No,Yes,uploaded_v2-1
+342,Vietnam,Lao Cai,Hoang Lien Son,Fansipan,3143,22.3033,103.775,Fansipan Trek,Moderate,2,20,Tram Ton,Sep-Dec;Mar-May,Yes,,,92,500,Summit Trek,High,No,No,Yes,uploaded_v2-1
+343,South Korea,Jeju,Hallasan National Park,Hallasan,1947,33.3617,126.5292,Hallasan Trek,Easy-Moderate,1,18,Seongpanak,Mar-Nov,Yes,,,97,500,Summit Trek,High,No,No,Yes,uploaded_v2-1
+344,Philippines,Benguet,Cordillera Central,Mount Pulag,2922,16.5945,120.907,Mount Pulag Trek,Easy-Moderate,2,12,Ambangeg,Nov-Mar,Yes,,,95,300,Summit Trek,High,No,No,Yes,uploaded_v2-1
+345,Australia,New South Wales,Snowy Mountains,Mount Kosciuszko,2228,-36.4559,148.2636,Mount Kosciuszko Summit Walk,Easy,1,18,Charlotte Pass,Nov-Apr,No,,1840,99,1500,Summit Trek,High,No,No,Yes,uploaded_v2-1
+346,Indonesia,Papua,Sudirman Range,Carstensz Pyramid (Puncak Jaya),4884,-4.0833,137.1833,Carstensz Pyramid Expedition,Hard,14,40,Carstensz Base Camp,May-Oct,Yes,AD,1962,70,15,Expedition,High,No,Yes,Yes,uploaded_v2-1
+347,New Zealand,Canterbury,Southern Alps,Aoraki / Mount Cook,3724,-43.595,170.1418,Mount Cook Linda Glacier Route,Extreme,3,20,Plateau Hut,Nov-Mar,No,AD,1894,40,40,Peak Climbing,High,No,No,Yes,uploaded_v2-1
+348,New Zealand,West Coast,Southern Alps,Mount Tasman,3497,-43.5667,170.1583,Mount Tasman Climb,Extreme,3,25,Plateau Hut,Nov-Mar,No,AD,1895,40,15,Peak Climbing,High,No,No,Yes,uploaded_v2-1
+349,New Zealand,Otago,Southern Alps,Mount Aspiring,3033,-44.3833,168.7333,Mount Aspiring Northwest Ridge,Hard,3,30,Colin Todd Hut,Dec-Mar,No,AD,1909,55,30,Peak Climbing,High,No,No,Yes,uploaded_v2-1
+350,New Zealand,Southland,Fiordland,Mackinnon Pass,1154,-44.8,167.8,Milford Track,Moderate,4,54,Glade Wharf,Nov-Apr,Yes,,,97,1500,Trek,High,No,No,,uploaded_v2-1
+351,New Zealand,Otago-Southland,Fiordland,Harris Saddle,1255,-44.72,168.1,Routeburn Track,Moderate,3,32,Routeburn Shelter,Nov-Apr,Yes,,,97,1000,Trek,High,No,No,,uploaded_v2-1
+352,New Zealand,Manawatu-Whanganui,Tongariro National Park,Red Crater,1886,-39.1333,175.6333,Tongariro Alpine Crossing,Easy-Moderate,1,19,Mangatepopo,Nov-Apr,No,,,95,1500,Trek,High,No,No,,uploaded_v2-1
+353,Australia,Tasmania,Cradle Mountain-Lake St Clair,Mount Ossa,1617,-41.8667,146.025,Overland Track,Moderate,6,65,Ronny Creek,Nov-Apr,Yes,,,95,1500,Trek,High,No,No,,uploaded_v2-1
+354,Papua New Guinea,Chimbu,Bismarck Range,Mount Wilhelm,4509,-5.7833,145.0333,Mount Wilhelm Trek,Moderate,3,20,Pindaunde,May-Sep,No,,1938,85,20,Summit Trek,High,No,No,Yes,uploaded_v2-1
+355,Antarctica,Ellsworth Mountains,Sentinel Range,Vinson Massif,4892,-78.5254,-85.6171,Vinson Massif Expedition,Hard,21,30,Vinson Base Camp,Dec-Jan,Yes,PD,1966,85,30,Expedition,High,No,Yes,Yes,uploaded_v2-1
+356,Nepal,Gandaki,Manaslu (Gorkha),Himalchuli,7893,28.4361,84.6347,Himalchuli Expedition,Extreme,40,150,Himalchuli Base Camp,Apr-May;Sep-Oct,Yes,D,1960,25,1,Expedition,High,No,No,Yes,uploaded_v2-1
+357,Nepal,Gandaki,Manaslu (Gorkha),Ngadi Chuli (Manaslu North),7871,28.5167,84.5667,Ngadi Chuli Expedition,Extreme,40,150,Ngadi Chuli Base Camp,Apr-May;Sep-Oct,Yes,D,1970,25,1,Expedition,High,No,No,Yes,uploaded_v2-1
+358,Nepal,Koshi,Kanchenjunga (Taplejung),Kangchenjunga Central,8482,27.7,88.15,Kangchenjunga Central Expedition,Extreme,60,220,Pangpema,Apr-May,Yes,D,1978,20,1,Expedition,High,No,No,Yes,uploaded_v2-1
+359,Nepal,Koshi,Kanchenjunga (Taplejung),Kangchenjunga South,8476,27.69,88.14,Kangchenjunga South Expedition,Extreme,60,200,Oktang,Apr-May,Yes,D,1978,20,1,Expedition,High,No,No,Yes,uploaded_v2-1
+360,Nepal,Koshi,Khumbu (Solukhumbu),Lhotse Middle,8410,27.96,86.94,Lhotse Middle Expedition,Extreme,55,130,Everest Base Camp,Apr-May,Yes,D,2001,10,1,Expedition,High,No,No,Yes,uploaded_v2-1
+361,China,Tibet,Namche Barwa,Namcha Barwa,7782,29.6306,95.0556,Namcha Barwa Expedition,Extreme,45,60,Namcha Barwa Base Camp,Oct-Nov,Yes,TD,1992,20,1,Expedition,High,No,No,Yes,uploaded_v2-1
+362,China,Tibet,Ngari,Gurla Mandhata,7694,30.4433,81.3,Gurla Mandhata Expedition,Extreme,35,60,Gurla Mandhata Base Camp,May-Jun;Sep-Oct,Yes,AD,1985,30,1,Expedition,High,No,No,Yes,uploaded_v2-1
+363,China,Xinjiang,Pamir,Kongur Tagh,7649,38.5942,75.3083,Kongur Expedition,Extreme,30,70,Kongur Base Camp,Jun-Aug,Yes,AD,1981,35,1,Expedition,High,No,No,Yes,uploaded_v2-1
+364,Pakistan,Gilgit-Baltistan,Hunza,Distaghil Sar,7885,36.325,75.1883,Distaghil Sar Expedition,Extreme,45,100,Distaghil Sar Base Camp,Jun-Aug,Yes,D,1960,25,1,Expedition,High,No,No,Yes,uploaded_v2-1
+365,Pakistan,Gilgit-Baltistan,Hunza,Batura Sar,7795,36.51,74.52,Batura Sar Expedition,Extreme,45,100,Batura Base Camp,Jun-Aug,Yes,D,1976,20,1,Expedition,High,No,No,Yes,uploaded_v2-1
+366,Switzerland,Bern,Bernese Alps,Monch,4107,46.5583,7.9967,Monch Normal Route,Moderate-Difficult,2,12,Monchsjoch Hut,Jun-Sep,No,PD,1857,75,200,Peak Climbing,High,No,No,Yes,uploaded_v2-1
+367,Switzerland,Valais,Bernese Alps,Finsteraarhorn,4274,46.5372,8.1264,Finsteraarhorn Normal Route,Hard,3,18,Finsteraarhorn Hut,Jul-Sep,No,PD,1829,60,80,Peak Climbing,High,No,No,Yes,uploaded_v2-1
+368,Switzerland,Valais,Bernese Alps,Aletschhorn,4193,46.4642,8.0347,Aletschhorn Normal Route,Hard,2,16,Oberaletsch Hut,Jul-Sep,No,PD,1859,55,50,Peak Climbing,High,No,No,Yes,uploaded_v2-1
+369,France,Auvergne-Rhone-Alpes,Mont Blanc Massif,Grandes Jorasses,4208,45.8683,6.9858,Grandes Jorasses Normal Route,Hard,3,14,Boccalatte Hut,Jul-Sep,No,D,1865,45,30,Peak Climbing,High,No,No,Yes,uploaded_v2-1
+370,France,Auvergne-Rhone-Alpes,Mont Blanc Massif,Aiguille Verte,4122,45.9333,6.9667,Aiguille Verte Whymper Couloir,Hard,2,12,Charpoua Hut,Jul-Sep,No,D,1865,50,30,Peak Climbing,High,No,No,Yes,uploaded_v2-1
+371,France,Auvergne-Rhone-Alpes,Mont Blanc Massif,Mont Blanc du Tacul,4248,45.8517,6.889,Mont Blanc du Tacul Normal Route,Moderate-Difficult,1,10,Cosmiques Hut,Jun-Sep,No,PD,1855,85,500,Peak Climbing,High,No,No,Yes,uploaded_v2-1
+372,France,Auvergne-Rhone-Alpes,Ecrins,Barre des Ecrins,4102,44.9186,6.3586,Barre des Ecrins Normal Route,Hard,2,14,Ecrins Hut,Jul-Sep,No,PD,1864,70,150,Peak Climbing,High,No,No,Yes,uploaded_v2-1
+373,France,Auvergne-Rhone-Alpes,Ecrins,La Meije,3983,45.0042,6.3086,La Meije Traverse,Extreme,2,12,Promontoire Hut,Jul-Sep,No,D,1877,55,40,Peak Climbing,High,No,No,Yes,uploaded_v2-1
+374,Italy,Piedmont,Cottian Alps,Monviso,3841,44.6672,7.0925,Monviso Normal Route,Moderate-Difficult,2,14,Quintino Sella Hut,Jun-Sep,No,F,1861,80,150,Peak Climbing,High,No,No,Yes,uploaded_v2-1
+375,Italy,South Tyrol,Ortler Alps,Ortler,3905,46.5086,10.5453,Ortler Normal Route,Hard,2,14,Payer Hut,Jul-Sep,No,PD,1804,70,100,Peak Climbing,High,No,No,Yes,uploaded_v2-1
+376,Austria,Tyrol,Otztal Alps,Wildspitze,3768,46.8853,10.8672,Wildspitze Normal Route,Moderate-Difficult,2,16,Breslauer Hut,Jul-Sep,No,PD,1848,80,150,Peak Climbing,High,No,No,Yes,uploaded_v2-1
+377,Italy,Veneto-Trentino,Dolomites,Marmolada,3343,46.4347,11.8661,Marmolada Normal Route,Moderate,1,10,Pian dei Fiacconi,Jun-Sep,No,PD,1864,80,150,Peak Climbing,High,No,No,Yes,uploaded_v2-1
+378,Italy,Abruzzo,Apennines,Corno Grande (Gran Sasso),2912,42.4692,13.5658,Corno Grande Via Normale,Moderate,1,12,Campo Imperatore,Jun-Sep,No,F,1573,90,200,Summit Trek,High,No,No,Yes,uploaded_v2-1
+379,Spain,Aragon,Pyrenees,Monte Perdido,3355,42.67,0.0333,Monte Perdido Trek,Moderate-Difficult,2,20,Pineta,Jun-Sep,No,PD,1802,75,80,Peak Climbing,High,No,No,Yes,uploaded_v2-1
+380,France,Occitanie,Pyrenees,Vignemale,3298,42.7722,-0.145,Vignemale Trek,Moderate-Difficult,2,20,Gavarnie,Jun-Sep,No,PD,1838,80,50,Peak Climbing,High,No,No,Yes,uploaded_v2-1
+381,Poland,Lesser Poland,Tatra Mountains,Rysy,2499,49.1794,20.0881,Rysy Trek,Moderate,1,20,Palenica Bialczanska,Jun-Sep,No,,,90,500,Summit Trek,High,No,No,Yes,uploaded_v2-1
+382,Slovakia,Presov,High Tatras,Gerlachovsky stit,2655,49.1639,20.1328,Gerlach Guided Climb,Hard,1,15,Hrebienok,Jun-Sep,Yes,PD,Unknown,85,100,Peak Climbing,High,No,No,Yes,uploaded_v2-1
+383,Montenegro,Zabljak,Durmitor,Bobotov Kuk,2523,43.1272,19.0267,Bobotov Kuk Trek,Moderate,1,14,Zabljak,Jun-Sep,No,,,95,100,Summit Trek,High,No,No,Yes,uploaded_v2-1
+384,North Macedonia,Debar,Korab,Mount Korab,2764,41.7931,20.5458,Korab Trek,Moderate,2,20,Radomire,Jul-Sep,No,,,90,50,Summit Trek,High,No,No,Yes,uploaded_v2-1
+385,Bulgaria,Blagoevgrad,Pirin,Vihren,2914,41.7667,23.3992,Vihren Trek,Moderate,1,14,Vihren Hut,Jun-Sep,No,,,95,150,Summit Trek,High,No,No,Yes,uploaded_v2-1
+386,Norway,Innlandet,Jotunheimen,Glittertind,2465,61.6522,8.5583,Glittertind Trek,Moderate,1,14,Glitterheim,Jun-Sep,No,,,95,100,Summit Trek,High,No,No,Yes,uploaded_v2-1
+387,Norway,Innlandet,Jotunheimen,Besseggen Ridge,1743,61.5,8.7,Besseggen Ridge Hike,Moderate,1,14,Gjendesheim,Jun-Sep,No,,,97,1500,Trek,High,No,No,,uploaded_v2-1
+388,United Kingdom,England,Lake District,Helvellyn,950,54.5275,-3.0166,Helvellyn Striding Edge,Moderate,1,13,Glenridding,Apr-Oct,No,,,95,800,Summit Trek,High,No,No,Yes,uploaded_v2-1
+389,United Kingdom,Wales,Brecon Beacons,Pen y Fan,886,51.8837,-3.4366,Pen y Fan Trek,Easy,1,10,Pont ar Daf,Apr-Oct,No,,,98,1000,Summit Trek,High,No,No,Yes,uploaded_v2-1
+390,Ireland,Kerry,MacGillycuddys Reeks,Carrauntoohil,1038,52.0006,-9.7425,Carrauntoohil Devils Ladder,Moderate,1,12,Cronins Yard,May-Sep,No,,,95,500,Summit Trek,High,No,No,Yes,uploaded_v2-1
+391,Italy,Veneto,Dolomites,Rifugio Lagazuoi,2752,46.5167,12.0,Alta Via 1,Moderate-Difficult,10,120,Lago di Braies,Jul-Sep,No,,,90,600,Trek,High,No,No,,uploaded_v2-1
+392,United Kingdom,Scotland,West Highlands,Devils Staircase,548,56.69,-4.95,West Highland Way,Moderate,7,154,Milngavie,May-Sep,No,,,95,3000,Trek,High,No,No,,uploaded_v2-1
+393,United Kingdom,England,Pennines,Cross Fell,893,54.7167,-2.4833,Pennine Way,Difficult,16,429,Edale,May-Sep,No,,,70,500,Trek,High,No,No,,uploaded_v2-1
+394,United Kingdom,England,Lake District-North York Moors,Kidsty Pike,780,54.4965,-2.868,Coast to Coast Walk,Moderate-Difficult,13,307,St Bees,May-Sep,No,,,85,1000,Trek,High,No,No,,uploaded_v2-1
+395,Georgia,Samegrelo-Zemo Svaneti,Svaneti,Chkhunderi Pass,2700,43.0,42.9,Mestia to Ushguli Trek,Moderate,4,55,Mestia,Jul-Sep,No,,,93,300,Trek,High,No,No,,uploaded_v2-1
+396,Turkey,Rize,Kackar Mountains,Kackar Dagi,3937,40.8333,41.15,Kackar Trek,Moderate-Difficult,4,50,Yaylalar,Jul-Sep,No,,,75,100,Summit Trek,High,No,No,Yes,uploaded_v2-1
+397,Turkey,Kayseri,Erciyes,Mount Erciyes,3917,38.5333,35.45,Erciyes Trek,Moderate,1,10,Erciyes Ski Center,Jun-Sep,No,,,90,100,Summit Trek,High,No,No,Yes,uploaded_v2-1
+398,Armenia,Aragatsotn,Aragats,Mount Aragats,4090,40.5333,44.2,Aragats Trek,Moderate,1,12,Kari Lake,Jun-Sep,No,,,95,200,Summit Trek,High,No,No,Yes,uploaded_v2-1
+399,Russia,Kamchatka Krai,Klyuchevskaya Group,Klyuchevskaya Sopka,4750,56.0564,160.6425,Klyuchevskaya Sopka Climb,Hard,10,40,Klyuchi,Jul-Sep,Yes,PD,1788,70,10,Peak Climbing,High,No,No,Yes,uploaded_v2-1
+400,United States,Colorado,Sawatch Range,Mount Massive,4398,39.1875,-106.4757,Mount Massive Trek,Moderate-Difficult,1,22,Mount Massive Trailhead,Jun-Sep,No,,,90,200,Summit Trek,High,No,No,Yes,uploaded_v2-1
+401,United States,Colorado,Sawatch Range,Mount Harvard,4395,38.9244,-106.3207,Mount Harvard Trek,Moderate-Difficult,1,22,North Cottonwood Trailhead,Jun-Sep,No,,,85,150,Summit Trek,High,No,No,Yes,uploaded_v2-1
+402,United States,Colorado,Sangre de Cristo,Blanca Peak,4374,37.5775,-105.4856,Blanca Peak Trek,Difficult,1,20,Lake Como Road,Jun-Sep,No,,,75,150,Summit Trek,High,No,No,Yes,uploaded_v2-1
+403,United States,Colorado,San Juan Mountains,Uncompahgre Peak,4361,38.0717,-107.4622,Uncompahgre Peak Trek,Moderate,1,12,Nellie Creek Trailhead,Jun-Sep,No,,,90,300,Summit Trek,High,No,No,Yes,uploaded_v2-1
+404,United States,Colorado,San Juan Mountains,Mount Sneffels,4315,38.0033,-107.7922,Mount Sneffels Trek,Moderate-Difficult,1,10,Yankee Boy Basin,Jul-Sep,No,,,85,200,Summit Trek,High,No,No,Yes,uploaded_v2-1
+405,United States,Colorado,Elk Mountains,Capitol Peak,4307,39.1503,-107.0828,Capitol Peak Knife Edge,Extreme,2,27,Capitol Creek Trailhead,Jul-Sep,No,PD,Unknown,45,60,Peak Climbing,High,No,No,Yes,uploaded_v2-1
+406,United States,Arizona,San Francisco Peaks,Humphreys Peak,3851,35.3464,-111.6781,Humphreys Peak Trek,Moderate,1,17,Arizona Snowbowl,Jun-Oct,No,,,95,300,Summit Trek,High,No,No,Yes,uploaded_v2-1
+407,United States,New Mexico,Sangre de Cristo,Wheeler Peak,4011,36.5567,-105.4167,Wheeler Peak Trek,Moderate,1,14,Taos Ski Valley,Jun-Sep,No,,,95,200,Summit Trek,High,No,No,Yes,uploaded_v2-1
+408,United States,Wyoming,Wind River Range,Gannett Peak,4207,43.1842,-109.6542,Gannett Peak Climb,Hard,4,75,Elkhart Park,Jul-Sep,No,PD,1922,50,40,Peak Climbing,High,No,No,Yes,uploaded_v2-1
+409,United States,Utah,Uinta Mountains,Kings Peak,4123,40.7764,-110.3728,Kings Peak Trek,Moderate-Difficult,3,45,Henrys Fork Trailhead,Jul-Sep,No,,,85,100,Summit Trek,High,No,No,Yes,uploaded_v2-1
+410,United States,New York,Adirondacks,Mount Marcy,1629,44.1128,-73.9236,Mount Marcy Trek,Moderate,1,23,Adirondak Loj,Jun-Oct,No,,,95,300,Summit Trek,High,No,No,Yes,uploaded_v2-1
+411,United States,North Carolina,Black Mountains,Mount Mitchell,2037,35.765,-82.2653,Mount Mitchell Trek,Moderate,1,18,Black Mountain Campground,Apr-Oct,No,,,95,200,Summit Trek,High,No,No,Yes,uploaded_v2-1
+412,United States,California,Cascade Range,Lassen Peak,3187,40.4881,-121.5053,Lassen Peak Trail,Moderate,1,8,Lassen Peak Trailhead,Jul-Oct,No,,,95,300,Summit Trek,High,No,No,Yes,uploaded_v2-1
+413,United States,Washington,Cascade Range,Mount Adams,3743,46.2024,-121.4909,Mount Adams South Spur,Moderate-Difficult,2,20,Cold Springs Campground,Jun-Sep,Yes,PD,Unknown,70,200,Peak Climbing,High,No,No,Yes,uploaded_v2-1
+414,United States,Washington,Olympic Mountains,Mount Olympus,2428,47.8007,-123.7108,Mount Olympus Hoh River Route,Hard,3,70,Hoh Rain Forest,Jul-Sep,Yes,PD,1907,55,60,Peak Climbing,High,No,No,Yes,uploaded_v2-1
+415,United States,Hawaii,Big Island,Mauna Kea,4207,19.8207,-155.4681,Mauna Kea Humuula Trail,Moderate,1,19,Mauna Kea Visitor Center,Year-round,Yes,,,90,100,Summit Trek,High,No,No,Yes,uploaded_v2-1
+416,Canada,Alberta,Canadian Rockies,Mount Temple,3544,51.3569,-116.2328,Mount Temple Normal Route,Hard,1,16,Moraine Lake,Jul-Sep,No,PD,1894,65,100,Peak Climbing,High,No,No,Yes,uploaded_v2-1
+417,Canada,Alberta,Columbia Icefield,Mount Athabasca,3491,52.1867,-117.25,Mount Athabasca North Glacier,Hard,1,12,Columbia Icefield,Jun-Sep,No,PD,1898,75,200,Peak Climbing,High,No,No,Yes,uploaded_v2-1
+418,Canada,British Columbia,Selkirk Mountains,Mount Sir Donald,3297,51.2625,-117.4792,Mount Sir Donald Northwest Ridge,Hard,1,10,Glacier National Park,Jul-Sep,No,AD,1890,65,100,Peak Climbing,High,No,No,Yes,uploaded_v2-1
+419,Canada,Alberta,Canadian Rockies,Mount Columbia,3747,52.15,-117.44,Mount Columbia Normal Route,Hard,3,40,Columbia Icefield,Jul-Aug,No,PD,1902,55,30,Peak Climbing,High,No,No,Yes,uploaded_v2-1
+420,Mexico,Mexico State-Puebla,Trans-Mexican Volcanic Belt,Iztaccihuatl,5230,19.1792,-98.6428,Iztaccihuatl Arista del Sol,Hard,2,20,La Joya,Nov-Mar,No,PD,Unknown,75,100,Peak Climbing,High,No,No,Yes,uploaded_v2-1
+421,Mexico,Mexico State,Trans-Mexican Volcanic Belt,Nevado de Toluca,4680,19.1083,-99.7583,Nevado de Toluca Trek,Easy-Moderate,1,8,Parking de la Mina,Oct-Mar,No,,,95,200,Summit Trek,High,No,No,Yes,uploaded_v2-1
+422,Guatemala,Quetzaltenango,Volcanic Highlands,Volcan Tajumulco,4220,15.0433,-91.9028,Tajumulco Trek,Moderate,2,14,San Marcos,Nov-Apr,No,,,90,200,Summit Trek,High,No,No,Yes,uploaded_v2-1
+423,Guatemala,Quetzaltenango,Volcanic Highlands,Volcan Santa Maria,3772,14.7569,-91.5522,Santa Maria Volcano Trek,Moderate,1,10,Llanos del Pinal,Nov-Apr,No,,,90,300,Summit Trek,High,No,No,Yes,uploaded_v2-1
+424,Dominican Republic,La Vega,Cordillera Central,Pico Duarte,3098,19.0231,-70.9847,Pico Duarte Trek,Difficult,3,50,La Ciénaga,Nov-Mar,Yes,,,85,300,Summit Trek,High,No,No,Yes,uploaded_v2-1
+425,Jamaica,Portland-St Thomas,Blue Mountains,Blue Mountain Peak,2256,18.045,-76.58,Blue Mountain Peak Trek,Moderate,1,12,Holywell,Dec-Apr,No,,,95,500,Summit Trek,High,No,No,Yes,uploaded_v2-1
+426,Cuba,Santiago de Cuba,Sierra Maestra,Pico Turquino,1974,19.9917,-76.8372,Pico Turquino Trek,Moderate,2,20,Alto del Naranjo,Dec-Apr,Yes,,,90,100,Summit Trek,High,No,No,Yes,uploaded_v2-1
+427,Panama,Chiriqui,Talamanca,Volcan Baru,3475,8.8083,-82.5428,Volcan Baru Trek,Moderate-Difficult,1,14,Boquete,Jan-Apr,No,,,90,300,Summit Trek,High,No,No,Yes,uploaded_v2-1
+428,Peru,Ancash,Cordillera Blanca,Huascaran Norte,6654,-9.0833,-77.6,Huascaran Norte Climb,Extreme,14,40,Huascaran Base Camp,Jun-Aug,Yes,AD,1908,40,10,Expedition,High,No,No,Yes,uploaded_v2-1
+429,Bolivia,La Paz,Cordillera Real,Illampu,6368,-15.8333,-68.5333,Illampu Expedition,Extreme,12,30,Illampu Base Camp,May-Sep,Yes,AD,1928,40,5,Expedition,High,No,No,Yes,uploaded_v2-1
+430,Chile,Arica y Parinacota,Altiplano,Parinacota,6348,-18.1667,-69.15,Parinacota Climb,Hard,3,15,Lauca Base Camp,May-Oct,Yes,F,Unknown,75,50,Peak Climbing,High,No,No,Yes,uploaded_v2-1
+431,Argentina,Mendoza,Andes,Tupungato,6570,-33.3667,-69.8,Tupungato Expedition,Hard,14,50,Tupungato Base Camp,Dec-Feb,Yes,F,1897,50,15,Expedition,High,No,No,Yes,uploaded_v2-1
+432,Argentina,San Juan,Andes,Mercedario,6720,-31.9833,-70.1167,Mercedario Expedition,Hard,16,70,Mercedario Base Camp,Dec-Feb,Yes,PD,1934,40,10,Expedition,High,No,No,Yes,uploaded_v2-1
+433,Argentina,Rio Negro,Patagonia,Cerro Tronador,3491,-41.15,-71.8833,Cerro Tronador Climb,Hard,3,20,Pampa Linda,Dec-Mar,No,PD,1934,55,30,Peak Climbing,High,No,No,Yes,uploaded_v2-1
+434,Chile,Araucania,Lake District,Volcan Villarrica,2847,-39.4208,-71.9392,Villarrica Summit Climb,Moderate,1,8,Pucon Ski Center,Nov-Mar,Yes,,,85,500,Summit Trek,High,No,No,Yes,uploaded_v2-1
+435,Chile,Los Lagos,Lake District,Volcan Osorno,2652,-41.1,-72.5,Osorno Summit Climb,Moderate-Difficult,1,10,La Burbuja,Dec-Mar,Yes,,,80,200,Summit Trek,High,No,No,Yes,uploaded_v2-1
+436,Colombia,Boyaca,Sierra Nevada del Cocuy,Ritacuba Blanco,5330,6.4833,-72.2833,Ritacuba Blanco Climb,Hard,2,12,Cabana Ritacuba,Dec-Mar,Yes,PD,Unknown,65,30,Peak Climbing,High,No,No,Yes,uploaded_v2-1
+437,Colombia,Tolima,Los Nevados,Nevado del Tolima,5215,4.6542,-75.33,Nevado del Tolima Climb,Hard,3,20,Laguna del Otun,Dec-Mar,Yes,PD,Unknown,65,30,Peak Climbing,High,No,No,Yes,uploaded_v2-1
+438,Venezuela,Merida,Sierra Nevada de Merida,Pico Bolivar,4978,8.5472,-71.0397,Pico Bolivar Climb,Hard,4,30,La Aguada,Dec-Mar,Yes,PD,1935,60,20,Peak Climbing,High,No,No,Yes,uploaded_v2-1
+439,Peru,Cusco,Vilcabamba,Choquequirao,3033,-13.3889,-72.8636,Choquequirao Trek,Difficult,4,64,Cachora,May-Oct,No,,,85,300,Trek,High,No,No,,uploaded_v2-1
+440,Ecuador,Cotopaxi,Western Cordillera,Quilotoa Crater,3914,-0.85,-78.8167,Quilotoa Loop,Moderate,3,36,Sigchos,May-Sep,No,,,95,300,Trek,High,No,No,,uploaded_v2-1
+441,Greenland,Sermersooq,Watkins Mountains,Gunnbjorn Fjeld,3694,68.9189,-29.8997,Gunnbjorn Fjeld Expedition,Hard,14,40,Gunnbjorn Base Camp,Apr-Jun,Yes,AD,1935,60,3,Expedition,High,No,No,Yes,uploaded_v2-1
+442,Antarctica,Ross Island,Ross Archipelago,Mount Erebus,3794,-77.53,167.17,Mount Erebus Climb,Hard,7,20,Fang Glacier Camp,Nov-Jan,Yes,PD,1908,80,2,Expedition,High,No,No,Yes,uploaded_v2-1
+443,Japan,Nagano,Hida Mountains,Yari-ga-take,3180,36.3422,137.6475,Yarigatake Trek,Moderate-Difficult,2,20,Kamikochi,Jul-Sep,No,,1828,85,500,Summit Trek,High,No,No,Yes,uploaded_v2-1
+444,Japan,Nagano-Gifu,Hida Mountains,Hotaka-dake,3190,36.2892,137.6481,Hotaka Traverse,Hard,3,25,Kamikochi,Jul-Sep,No,PD,Unknown,80,300,Peak Climbing,High,No,No,Yes,uploaded_v2-1
+445,Japan,Yamanashi,Akaishi Mountains,Kita-dake,3193,35.6744,138.2386,Kitadake Trek,Moderate,2,20,Hirogawara,Jul-Sep,No,,,90,300,Summit Trek,High,No,No,Yes,uploaded_v2-1
+446,Japan,Toyama,Tateyama,Tateyama,3015,36.5746,137.6161,Tateyama Trek,Moderate,2,14,Murodo,Jul-Sep,No,,,95,500,Summit Trek,High,No,No,Yes,uploaded_v2-1
+447,South Korea,Gangwon,Seoraksan National Park,Seoraksan (Daecheongbong),1708,38.1197,128.4656,Seoraksan Trek,Moderate,2,20,Osaek,May-Oct,Yes,,,95,500,Summit Trek,High,No,No,Yes,uploaded_v2-1
+448,South Korea,South Gyeongsang,Jirisan National Park,Jirisan (Cheonwangbong),1915,35.3367,127.7306,Jirisan Traverse,Difficult,3,25,Seongsamjae,May-Oct,Yes,,,85,300,Summit Trek,High,No,No,Yes,uploaded_v2-1
+449,Taiwan,Taichung,Shei-Pa National Park,Xueshan,3886,24.3833,121.2333,Xueshan Trek,Moderate,2,22,Wuling Farm,Apr-Nov,Yes,,,90,400,Summit Trek,High,No,No,Yes,uploaded_v2-1
+450,Myanmar,Kachin,Hkakabo Razi Range,Hkakabo Razi,5881,28.3333,97.4667,Hkakabo Razi Expedition,Extreme,45,100,Tahaundam,Jun-Sep,Yes,D,1996,20,1,Expedition,High,No,No,Yes,uploaded_v2-1
+451,Myanmar,Chin,Chin Hills,Nat Ma Taung (Mount Victoria),3053,21.2583,93.9208,Mount Victoria Trek,Moderate,2,14,Kanpetlet,Nov-Apr,Yes,,,90,20,Summit Trek,High,No,No,Yes,uploaded_v2-1
+452,Malaysia,Pahang,Taman Negara,Gunung Tahan,2187,4.6333,102.2333,Gunung Tahan Trek,Difficult,7,90,Kuala Tahan,Mar-Sep,Yes,,,70,50,Summit Trek,High,No,No,Yes,uploaded_v2-1
+453,Philippines,Davao,Mindanao,Mount Apo,2954,6.9872,125.2706,Mount Apo Trek,Moderate-Difficult,3,20,Kapatagan,Mar-Jun,Yes,,,90,300,Summit Trek,High,No,No,Yes,uploaded_v2-1
+454,Indonesia,Bali,Kintamani,Mount Batur,1717,-8.2419,115.3775,Mount Batur Sunrise Trek,Easy,1,6,Toya Bungkah,Apr-Oct,No,,,99,1000,Summit Trek,High,No,No,Yes,uploaded_v2-1
+455,Sri Lanka,Nuwara Eliya,Horton Plains,World's End,2100,6.8,80.8,Horton Plains World's End Trail,Easy,1,9,Horton Plains Entrance,Jan-Mar,Yes,,,97,500,Trek,High,No,No,,uploaded_v2-1
+456,New Zealand,Manawatu-Whanganui,Tongariro National Park,Mount Ruapehu,2797,-39.2819,175.5645,Ruapehu Summit Climb,Moderate,1,12,Whakapapa,Nov-Apr,No,F,1879,85,200,Peak Climbing,High,No,No,Yes,uploaded_v2-1
+457,New Zealand,Taranaki,Egmont National Park,Mount Taranaki,2518,-39.2967,174.0633,Mount Taranaki Summit Track,Difficult,1,13,North Egmont,Nov-Apr,No,,1839,85,300,Summit Trek,High,No,No,Yes,uploaded_v2-1
+458,New Zealand,Southland,Fiordland,Mount Luxmore,1472,-45.4167,167.72,Kepler Track,Moderate,4,60,Kepler Track Control Gates,Nov-Apr,Yes,,,97,1000,Trek,High,No,No,,uploaded_v2-1
+459,Australia,Queensland,Wet Tropics,Mount Bartle Frere,1622,-17.3833,145.8167,Mount Bartle Frere Trek,Difficult,2,15,Josephine Falls,May-Sep,Yes,,,85,50,Summit Trek,High,No,No,Yes,uploaded_v2-1
+460,Australia,Northern Territory,West MacDonnell Ranges,Mount Sonder,1380,-23.6,132.5,Larapinta Trail,Moderate-Difficult,14,223,Alice Springs Telegraph Station,May-Sep,No,,,80,400,Trek,High,No,No,,uploaded_v2-1
+461,Tanzania,Arusha Region,Gregory Rift,Ol Doinyo Lengai,2962,-2.764,35.914,Ol Doinyo Lengai Trek,Difficult,1,10,Lake Natron,Jun-Oct,No,,,85,100,Summit Trek,High,No,No,Yes,uploaded_v2-1
+462,Ethiopia,Oromia,Bale Mountains,Tullu Demtu,4377,6.8167,39.75,Bale Mountains Trek,Moderate,5,70,Dinsho,Nov-Mar,Yes,,,90,50,Summit Trek,High,No,No,Yes,uploaded_v2-1
+463,Lesotho,Thaba-Tseka,Maloti Mountains,Thabana Ntlenyana,3482,-29.4667,29.2833,Thabana Ntlenyana Trek,Moderate,3,40,Sani Pass,Nov-Mar,Yes,,,90,100,Summit Trek,High,No,No,Yes,uploaded_v2-1
+464,Morocco,Beni Mellal-Khenifra,High Atlas,M'Goun,4071,31.5,-6.45,M'Goun Traverse,Moderate-Difficult,5,60,Tabant,Apr-Jun;Sep-Oct,No,,,85,60,Summit Trek,High,No,No,Yes,uploaded_v2-1
+465,Oman,Ad Dakhiliyah,Jebel Akhdar,Jebel Shams,3009,23.24,57.27,Jebel Shams Balcony Walk,Easy,1,10,Jebel Shams Village,Oct-Apr,No,,,98,200,Trek,High,No,No,,uploaded_v2-1
+466,Lebanon,North Governorate,Mount Lebanon,Qurnat as Sawda,3088,34.2958,36.0792,Qurnat as Sawda Trek,Moderate,1,15,Bsharri,Jun-Oct,No,,,85,50,Summit Trek,High,No,No,Yes,uploaded_v2-1
+467,India,Jammu and Kashmir,Pahalgam,Amarnath Cave,3888,34.2144,75.5,Amarnath Yatra Trek,Moderate,5,46,Pahalgam,Jul-Aug,Yes,,,90,2000,Trek,High,No,No,,uploaded_v2-1
+468,India,Uttarakhand,Garhwal (Rudraprayag),Madhmaheshwar,3497,30.6333,79.2,Madhmaheshwar Trek,Moderate,4,32,Ransi,May-Jun;Sep-Nov,No,,,94,300,Trek,High,No,No,,uploaded_v2-1
+469,India,Uttarakhand,Garhwal (Rudraprayag),Kedarnath,3583,30.7352,79.0669,Kedarnath Yatra Trek,Moderate,2,32,Gaurikund,May-Jun;Sep-Oct,No,,,95,3000,Trek,High,No,No,,uploaded_v2-1
+470,India,Himachal Pradesh,Kullu,Shrikhand Mahadev Trek,5227,31.56,77.63,Shrikhand Mahadev Trek,Hard,6,30,,Jun-Sep,No,,,,,Trek,Low,,,,starter_v1
+471,India,Uttarakhand,Pithoragarh,Adi Kailash Yatra,5945,30.15,80.73,Adi Kailash Yatra,Hard,7,60,,May-Oct,Yes,,,,,Trek,Low,,,,starter_v1
+472,India,Himachal Pradesh,Kinnaur,Kinnaur Kailash Trek,5486,31.67,78.42,Kinnaur Kailash Trek,Moderate-Hard,5,50,,Jun-Oct,No,,,,,Trek,Low,,,,starter_v1
+473,India,Himachal Pradesh,Lahaul-Spiti,Chandratal Lake,4270,32.47,77.58,Chandratal Lake,Easy,1,0,,Jun-Sep,No,,,,,Lake,Medium,,,,starter_v1
+474,India,Ladakh,Leh,Pangong Tso,4350,33.75,78.66,Pangong Tso,Easy,0,0,,May-Oct,Yes,,,,,Lake,Medium,,,,starter_v1
+475,India,Sikkim,North Sikkim,Gurudongmar Lake,5148,28.0,88.7,Gurudongmar Lake,Moderate,0,0,,Apr-Jun;Sep-Nov,Yes,,,,,Lake,Medium,,,,starter_v1
+476,India,Uttarakhand,Garhwal (Uttarkashi),Dayara Bugyal Trek,3864,30.84,78.33,Dayara Bugyal Trek,Easy-Moderate,5,25,,Apr-Jun;Sep-Nov,No,,,,,Trek,Medium,,,,starter_v1
+477,India,Uttarakhand,Garhwal (Uttarkashi),Gangotri Base Camp Trek,4000,30.99,78.94,Gangotri Base Camp Trek,Easy-Moderate,4,40,,May-Oct,No,,,,,Trek,Low,,,,starter_v1
+478,India,Ladakh,Zanskar,Zanskar Valley Pass Route,5000,33.61,77.12,Zanskar Valley Pass Route,Hard,7,60,,Jan-Mar,Yes,,,,,Pass,Low,,,,starter_v1
+479,Nepal,Mustang,Annapurna,Thorong La Pass,5416,28.79,83.94,Thorong La Pass,Moderate-Hard,12,160,,Apr-May;Sep-Oct,Yes,,,,,Pass,High,,,,starter_v1
